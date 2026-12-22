@@ -1556,6 +1556,7 @@
                                         Add post image
                                         <input type="file" accept="image/*" onchange="handlePostImage(event)" class="hidden">
                                     </label>
+                                    ${po.image ? `<button type="button" onclick="openCropModal(0,'post')" class="px-3 py-2 rounded-xl bg-indigo-50 text-indigo-600 text-[11px] font-semibold">Edit / crop</button>` : ''}
                                     ${po.image ? `<button type="button" onclick="getActiveView().post.image=null;saveState();renderDynamicEditor();renderPhonePreview();" class="px-3 py-2 rounded-xl bg-rose-50 text-rose-600 text-[11px] font-semibold">Hapus</button>` : ''}
                                 </div>
                                 <div class="grid grid-cols-3 gap-1.5 pt-1">
@@ -1778,7 +1779,7 @@
         let cropState = { idx: -1, target: 'photo', img: null, ratio: 'free', zoom: 1, rotation: 0, panX: 0, panY: 0, dragging: false, startX: 0, startY: 0, startPanX: 0, startPanY: 0, baseScale: 1 };
 
         function openCropModal(idx, target = 'photo') {
-            const src = target === 'group' ? getActiveView().chat.groupPhoto : target === 'wallpaper' ? getActiveView().chat.wallpaper : msgComposer.photos[idx];
+            const src = target === 'post' ? getActiveView().post.image : target === 'group' ? getActiveView().chat.groupPhoto : target === 'wallpaper' ? getActiveView().chat.wallpaper : msgComposer.photos[idx];
             if (!src) return;
             const img = new Image();
             img.crossOrigin = 'anonymous';
@@ -1943,6 +1944,12 @@
             ctx.drawImage(srcCanvas, sx, sy, sw, sh, 0, 0, out.width, out.height);
             const croppedData = out.toDataURL('image/jpeg', 0.92);
 
+            if (cropState.target === 'post') {
+                getActiveView().post.image = croppedData;
+                saveState(); closeCropModal(); renderDynamicEditor(); renderPhonePreview();
+                showToast('Gambar post disimpan!');
+                return;
+            }
             if (cropState.target === 'group') {
                 getActiveView().chat.groupPhoto = croppedData;
                 saveState(); closeCropModal(); renderDynamicEditor(); renderPhonePreview();
@@ -2243,6 +2250,17 @@
             const po = getActiveView().post;
             po.commentsList = (po.commentsList || []).filter(x => x.id !== id);
             saveState(); renderDynamicEditor(); renderPhonePreview();
+        }
+        function handlePostImage(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const r = new FileReader();
+            r.onload = () => {
+                getActiveView().post.image = r.result;
+                saveState(); renderDynamicEditor(); renderPhonePreview();
+                openCropModal(0, 'post');
+            };
+            r.readAsDataURL(file);
         }
         function handleStoryImage(e) {
             const f = e.target.files[0]; if (!f) return;
