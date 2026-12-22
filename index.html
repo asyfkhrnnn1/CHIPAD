@@ -12,10 +12,10 @@
         };
     </script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
-        body { font-family: 'Inter', system-ui, sans-serif; -webkit-tap-highlight-color: transparent; }
+        body { font-family: 'Inter', system-ui, sans-serif; }
         ::-webkit-scrollbar { width: 5px; height: 5px; }
         ::-webkit-scrollbar-track { background: transparent; }
         ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
@@ -34,27 +34,61 @@
         .msg-out-tail { border-top-right-radius: 3px !important; }
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-        .safe-bottom { padding-bottom: env(safe-area-inset-bottom, 0px); }
-    </style>
+    .app-instagram .bub-out{background:linear-gradient(135deg,#7638fa,#d300c5)!important;color:#fff!important;border-radius:18px}.app-instagram .bub-in{background:#efefef!important;color:#000!important;border-radius:18px}.app-instagram .ch-body{background-color:#fff}
+.app-tiktok .bub-out{background:#20d5ec!important;color:#000!important;border-radius:18px}.app-tiktok .bub-in{background:#f1f1f2!important;color:#161823!important;border-radius:18px}.app-tiktok .ch-body{background-color:#fff}
+.app-facebook .bub-out{background:#0084ff!important;color:#fff!important;border-radius:18px}.app-facebook .bub-in{background:#f0f2f5!important;color:#050505!important;border-radius:18px}.app-facebook .ch-body{background-color:#fff}
+.app-line .bub-out{background:#8de055!important;color:#111!important;border-radius:18px}.app-line .bub-in{background:#fff!important;color:#111!important;border-radius:18px}.app-line .ch-body{background-color:#8cabd9}.app-line .bub-out .tm::before{content:"Read "}
+.app-discord .bub-out{background:transparent!important;color:#dbdee1!important;border-radius:18px}.app-discord .bub-in{background:transparent!important;color:#dbdee1!important;border-radius:18px}.app-discord .ch-body{background-color:#313338}.app-discord .ch-body .justify-end{justify-content:flex-start}.app-discord .bub{box-shadow:none;max-width:100%}.app-discord .ch-head,.app-discord .ch-foot{background:#313338!important;color:#dbdee1!important}
+.app-snapchat .bub-out{background:transparent!important;color:#111!important;border-radius:18px}.app-snapchat .bub-in{background:transparent!important;color:#111!important;border-radius:18px}.app-snapchat .ch-body{background-color:#fff}.app-snapchat .bub{border-radius:0;box-shadow:none}.app-snapchat .bub-out{border-left:3px solid #f23c57}.app-snapchat .bub-in{border-left:3px solid #0eadff}.app-snapchat .ch-body .justify-end{justify-content:flex-start}
+.app-instagram .bub .tm{color:inherit;opacity:.6}.app-tiktok .bub .tm{color:inherit;opacity:.6}.app-facebook .bub .tm{color:inherit;opacity:.6}.app-line .bub .tm{color:inherit;opacity:.6}.app-discord .bub .tm{color:inherit;opacity:.6}.app-snapchat .bub .tm{color:inherit;opacity:.6}
+.app-instagram .bub .tm{display:none!important}.app-instagram .ch-body{background-color:#fff}.app-instagram.bg-\[\#0b141a\],.app-instagram[class*='0b141a'] .ch-body{background-color:#000;color:#fff}.app-instagram[class*='0b141a'] .bub-in{background:#262626!important;color:#fff!important}
+@media (max-width: 767px) {
+  body { flex-direction: column !important; height: 100dvh !important; }
+  body > aside { order: 3 !important; width: 100% !important; flex-direction: row !important; padding: 6px 10px !important; overflow-x: auto !important; }
+  body > aside > div { flex-direction: row !important; align-items: center !important; gap: 8px !important; margin: 0 !important; }
+  body > section { width: 100% !important; flex: 1 !important; min-height: 0 !important; border: 0 !important; }
+  body > main { min-height: 0 !important; }
+  body:not(.show-preview) > main { display: none !important; }
+  body.show-preview > section { display: none !important; }
+  main > header { overflow-x: auto !important; }
+  main > header > * { flex-shrink: 0 !important; }
+  #btn-capture, #btn-capture ~ button { white-space: nowrap !important; }
+  #export-btn-label { max-width: 90px !important; overflow: hidden !important; text-overflow: ellipsis !important; }
+  #mobile-toggle { display: block !important; flex-shrink: 0 !important; }
+  input, select, textarea { font-size: 16px !important; }
+}
+</style>
+<script>(function(w,T){typeof exports=="object"&&typeof module!="undefined"?T(exports):typeof define=="function"&&define.amd?define(["exports"],T):(w=typeof globalThis!="undefined"?globalThis:w||self,T(w.modernScreenshot={}))})(this,function(w){"use strict";var Qt=Object.defineProperty,Zt=Object.defineProperties;var er=Object.getOwnPropertyDescriptors;var Z=Object.getOwnPropertySymbols;var Be=Object.prototype.hasOwnProperty,Me=Object.prototype.propertyIsEnumerable;var Le=Math.pow,$e=(w,T,A)=>T in w?Qt(w,T,{enumerable:!0,configurable:!0,writable:!0,value:A}):w[T]=A,P=(w,T)=>{for(var A in T||(T={}))Be.call(T,A)&&$e(w,A,T[A]);if(Z)for(var A of Z(T))Me.call(T,A)&&$e(w,A,T[A]);return w},L=(w,T)=>Zt(w,er(T));var Oe=(w,T)=>{var A={};for(var I in w)Be.call(w,I)&&T.indexOf(I)<0&&(A[I]=w[I]);if(w!=null&&Z)for(var I of Z(w))T.indexOf(I)<0&&Me.call(w,I)&&(A[I]=w[I]);return A};var C=(w,T,A)=>new Promise((I,O)=>{var X=R=>{try{q(A.next(R))}catch(W){O(W)}},j=R=>{try{q(A.throw(R))}catch(W){O(W)}},q=R=>R.done?I(R.value):Promise.resolve(R.value).then(X,j);q((A=A.apply(w,T)).next())});var Fe;function T(e,t){return e[13]=1,e[14]=t>>8,e[15]=t&255,e[16]=t>>8,e[17]=t&255,e}const A=112,I=72,O=89,X=115;let j;function q(){const e=new Int32Array(256);for(let t=0;t<256;t++){let r=t;for(let n=0;n<8;n++)r=r&1?3988292384^r>>>1:r>>>1;e[t]=r}return e}function R(e){let t=-1;j||(j=q());for(let r=0;r<e.length;r++)t=j[(t^e[r])&255]^t>>>8;return t^-1}function W(e){const t=e.length-1;for(let r=t;r>=4;r--)if(e[r-4]===9&&e[r-3]===A&&e[r-2]===I&&e[r-1]===O&&e[r]===X)return r-3;return 0}function oe(e,t,r=!1){const n=new Uint8Array(13);t*=39.3701,n[0]=A,n[1]=I,n[2]=O,n[3]=X,n[4]=t>>>24,n[5]=t>>>16,n[6]=t>>>8,n[7]=t&255,n[8]=n[4],n[9]=n[5],n[10]=n[6],n[11]=n[7],n[12]=1;const s=R(n),a=new Uint8Array(4);if(a[0]=s>>>24,a[1]=s>>>16,a[2]=s>>>8,a[3]=s&255,r){const i=W(e);return e.set(n,i),e.set(a,i+13),e}else{const i=new Uint8Array(4);i[0]=0,i[1]=0,i[2]=0,i[3]=9;const o=new Uint8Array(54);return o.set(e,0),o.set(i,33),o.set(n,37),o.set(a,50),o}}const je="AAlwSFlz",qe="AAAJcEhZ",We="AAAACXBI";function Ve(e){let t=e.indexOf(je);return t===-1&&(t=e.indexOf(qe)),t===-1&&(t=e.indexOf(We)),t}const ae="[modern-screenshot]",U=typeof window!="undefined",He=U&&"Worker"in window,se=U&&"atob"in window,ze=U&&"btoa"in window,ee=U?(Fe=window.navigator)==null?void 0:Fe.userAgent:"",ie=ee.includes("Chrome"),G=ee.includes("AppleWebKit")&&!ie,te=ee.includes("Firefox"),Xe=e=>e&&"__CONTEXT__"in e,Ge=e=>e.constructor.name==="CSSFontFaceRule",Ye=e=>e.constructor.name==="CSSImportRule",k=e=>e.nodeType===1,V=e=>typeof e.className=="object",le=e=>e.tagName==="image",Je=e=>e.tagName==="use",H=e=>k(e)&&typeof e.style!="undefined"&&!V(e),Ke=e=>e.nodeType===8,Qe=e=>e.nodeType===3,$=e=>e.tagName==="IMG",Y=e=>e.tagName==="VIDEO",Ze=e=>e.tagName==="CANVAS",et=e=>e.tagName==="TEXTAREA",tt=e=>e.tagName==="INPUT",rt=e=>e.tagName==="STYLE",nt=e=>e.tagName==="SCRIPT",ot=e=>e.tagName==="SELECT",at=e=>e.tagName==="SLOT",st=e=>e.tagName==="IFRAME",it=(...e)=>console.warn(ae,...e);function lt(e){var r;const t=(r=e==null?void 0:e.createElement)==null?void 0:r.call(e,"canvas");return t&&(t.height=t.width=1),!!t&&"toDataURL"in t&&!!t.toDataURL("image/webp").includes("image/webp")}const re=e=>e.startsWith("data:");function ce(e,t){if(e.match(/^[a-z]+:\/\//i))return e;if(U&&e.match(/^\/\//))return window.location.protocol+e;if(e.match(/^[a-z]+:/i)||!U)return e;const r=J().implementation.createHTMLDocument(),n=r.createElement("base"),s=r.createElement("a");return r.head.appendChild(n),r.body.appendChild(s),t&&(n.href=t),s.href=e,s.href}function J(e){var t;return(t=e&&k(e)?e==null?void 0:e.ownerDocument:e)!=null?t:window.document}const K="http://www.w3.org/2000/svg";function ue(e,t,r){const n=J(r).createElementNS(K,"svg");return n.setAttributeNS(null,"width",e.toString()),n.setAttributeNS(null,"height",t.toString()),n.setAttributeNS(null,"viewBox",`0 0 ${e} ${t}`),n}function fe(e,t){let r=new XMLSerializer().serializeToString(e);return t&&(r=r.replace(/[\u0000-\u0008\v\f\u000E-\u001F\uD800-\uDFFF\uFFFE\uFFFF]/gu,"")),`data:image/svg+xml;charset=utf-8,${encodeURIComponent(r)}`}function ct(e,t="image/png",r=1){return C(this,null,function*(){try{return yield new Promise((n,s)=>{e.toBlob(a=>{a?n(a):s(new Error("Blob is null"))},t,r)})}catch(n){if(se)return ut(e.toDataURL(t,r));throw n}})}function ut(e){var o,c;const[t,r]=e.split(","),n=(c=(o=t.match(/data:(.+);/))==null?void 0:o[1])!=null?c:void 0,s=window.atob(r),a=s.length,i=new Uint8Array(a);for(let u=0;u<a;u+=1)i[u]=s.charCodeAt(u);return new Blob([i],{type:n})}function de(e,t){return new Promise((r,n)=>{const s=new FileReader;s.onload=()=>r(s.result),s.onerror=()=>n(s.error),s.onabort=()=>n(new Error(`Failed read blob to ${t}`)),t==="dataUrl"?s.readAsDataURL(e):t==="arrayBuffer"&&s.readAsArrayBuffer(e)})}const ft=e=>de(e,"dataUrl"),dt=e=>de(e,"arrayBuffer");function _(e,t){const r=J(t).createElement("img");return r.decoding="sync",r.loading="eager",r.src=e,r}function B(e,t){return new Promise(r=>{const{timeout:n,ownerDocument:s,onError:a,onWarn:i}=t!=null?t:{},o=typeof e=="string"?_(e,J(s)):e;let c=null,u=null;function l(){r(o),c&&clearTimeout(c),u==null||u()}if(n&&(c=setTimeout(l,n)),Y(o)){const d=o.currentSrc||o.src;if(!d)return o.poster?B(o.poster,t).then(r):l();if(o.readyState>=2)return l();const f=l,g=y=>{i==null||i("Failed video load",d,y),a==null||a(y),l()};u=()=>{o.removeEventListener("loadeddata",f),o.removeEventListener("error",g)},o.addEventListener("loadeddata",f,{once:!0}),o.addEventListener("error",g,{once:!0})}else{const d=le(o)?o.href.baseVal:o.currentSrc||o.src;if(!d)return l();const f=()=>C(this,null,function*(){if($(o)&&"decode"in o)try{yield o.decode()}catch(y){i==null||i("Failed to decode image, trying to render anyway",o.dataset.originalSrc||d,y)}l()}),g=y=>{i==null||i("Failed image load",o.dataset.originalSrc||d,y),l()};if($(o)&&o.complete)return f();u=()=>{o.removeEventListener("load",f),o.removeEventListener("error",g)},o.addEventListener("load",f,{once:!0}),o.addEventListener("error",g,{once:!0})}})}function ge(e,t){return C(this,null,function*(){H(e)&&($(e)||Y(e)?yield B(e,t):yield Promise.all(["img","video"].flatMap(r=>Array.from(e.querySelectorAll(r)).map(n=>B(n,t)))))})}const me=function(){let t=0;const r=()=>`0000${(Math.random()*Le(36,4)<<0).toString(36)}`.slice(-4);return()=>(t+=1,`u${r()}${t}`)}();function he(e){return e==null?void 0:e.split(",").map(t=>t.trim().replace(/"|'/g,"").toLowerCase()).filter(Boolean)}let we=0;function gt(e){const t=`${ae}[#${we}]`;return we++,{time:r=>e&&console.time(`${t} ${r}`),timeEnd:r=>e&&console.timeEnd(`${t} ${r}`),warn:(...r)=>e&&it(...r)}}function mt(e){return{cache:e?"no-cache":"force-cache"}}function D(e,t){return C(this,null,function*(){return Xe(e)?e:pe(e,L(P({},t),{autoDestruct:!0}))})}function pe(e,t){return C(this,null,function*(){var g,y,m,p,b;const{scale:r=1,workerUrl:n,workerNumber:s=1}=t||{},a=!!(t!=null&&t.debug),i=(g=t==null?void 0:t.features)!=null?g:!0,o=(y=e.ownerDocument)!=null?y:U?window.document:void 0,c=(p=(m=e.ownerDocument)==null?void 0:m.defaultView)!=null?p:U?window:void 0,u=new Map,l=L(P({width:0,height:0,quality:1,type:"image/png",scale:r,backgroundColor:null,style:null,filter:null,maximumCanvasSize:0,timeout:3e4,progress:null,debug:a,fetch:P({requestInit:mt((b=t==null?void 0:t.fetch)==null?void 0:b.bypassingCache),placeholderImage:"data:image/png;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",bypassingCache:!1},t==null?void 0:t.fetch),fetchFn:null,font:{},drawImageInterval:100,workerUrl:null,workerNumber:s,onCloneNode:null,onEmbedNode:null,onCreateForeignObjectSvg:null,includeStyleProperties:null,autoDestruct:!1},t),{__CONTEXT__:!0,log:gt(a),node:e,ownerDocument:o,ownerWindow:c,dpi:r===1?null:96*r,svgStyleElement:ye(o),svgDefsElement:o==null?void 0:o.createElementNS(K,"defs"),svgStyles:new Map,defaultComputedStyles:new Map,workers:[...Array.from({length:He&&n&&s?s:0})].map(()=>{try{const h=new Worker(n);return h.onmessage=S=>C(this,null,function*(){var N,F,x,xe;const{url:E,result:v}=S.data;v?(F=(N=u.get(E))==null?void 0:N.resolve)==null||F.call(N,v):(xe=(x=u.get(E))==null?void 0:x.reject)==null||xe.call(x,new Error(`Error receiving message from worker: ${E}`))}),h.onmessageerror=S=>{var v,N;const{url:E}=S.data;(N=(v=u.get(E))==null?void 0:v.reject)==null||N.call(v,new Error(`Error receiving message from worker: ${E}`))},h}catch(h){return l.log.warn("Failed to new Worker",h),null}}).filter(Boolean),fontFamilies:new Map,fontCssTexts:new Map,acceptOfImage:`${[lt(o)&&"image/webp","image/svg+xml","image/*","*/*"].filter(Boolean).join(",")};q=0.8`,requests:u,drawImageCount:0,tasks:[],features:i,isEnable:h=>{var S,E;return h==="restoreScrollPosition"?typeof i=="boolean"?!1:(S=i[h])!=null?S:!1:typeof i=="boolean"?i:(E=i[h])!=null?E:!0}});l.log.time("wait until load"),yield ge(e,{timeout:l.timeout,onWarn:l.log.warn}),l.log.timeEnd("wait until load");const{width:d,height:f}=ht(e,l);return l.width=d,l.height=f,l})}function ye(e){if(!e)return;const t=e.createElement("style"),r=t.ownerDocument.createTextNode(`
+.______background-clip--text {
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+`);return t.appendChild(r),t}function ht(e,t){let{width:r,height:n}=t;if(k(e)&&(!r||!n)){const s=e.getBoundingClientRect();r=r||s.width||Number(e.getAttribute("width"))||0,n=n||s.height||Number(e.getAttribute("height"))||0}return{width:r,height:n}}function wt(e,t){return C(this,null,function*(){const{log:r,timeout:n,drawImageCount:s,drawImageInterval:a}=t;r.time("image to canvas");const i=yield B(e,{timeout:n,onWarn:t.log.warn}),{canvas:o,context2d:c}=pt(e.ownerDocument,t),u=()=>{try{c==null||c.drawImage(i,0,0,o.width,o.height)}catch(l){t.log.warn("Failed to drawImage",l)}};if(u(),t.isEnable("fixSvgXmlDecode"))for(let l=0;l<s;l++)yield new Promise(d=>{setTimeout(()=>{u(),d()},l+a)});return t.drawImageCount=0,r.timeEnd("image to canvas"),o})}function pt(e,t){const{width:r,height:n,scale:s,backgroundColor:a,maximumCanvasSize:i}=t,o=e.createElement("canvas");o.width=Math.floor(r*s),o.height=Math.floor(n*s),o.style.width=`${r}px`,o.style.height=`${n}px`,i&&(o.width>i||o.height>i)&&(o.width>i&&o.height>i?o.width>o.height?(o.height*=i/o.width,o.width=i):(o.width*=i/o.height,o.height=i):o.width>i?(o.height*=i/o.width,o.width=i):(o.width*=i/o.height,o.height=i));const c=o.getContext("2d");return c&&a&&(c.fillStyle=a,c.fillRect(0,0,o.width,o.height)),{canvas:o,context2d:c}}function be(e,t){if(e.ownerDocument)try{const a=e.toDataURL();if(a!=="data:,")return _(a,e.ownerDocument)}catch(a){t.log.warn("Failed to clone canvas",a)}const r=e.cloneNode(!1),n=e.getContext("2d"),s=r.getContext("2d");try{return n&&s&&s.putImageData(n.getImageData(0,0,e.width,e.height),0,0),r}catch(a){t.log.warn("Failed to clone canvas",a)}return r}function yt(e,t){var r;try{if((r=e==null?void 0:e.contentDocument)!=null&&r.body)return ne(e.contentDocument.body,t)}catch(n){t.log.warn("Failed to clone iframe",n)}return e.cloneNode(!1)}function bt(e){const t=e.cloneNode(!1);return e.currentSrc&&e.currentSrc!==e.src&&(t.src=e.currentSrc,t.srcset=""),t.loading==="lazy"&&(t.loading="eager"),t}function St(e,t){return C(this,null,function*(){if(e.ownerDocument&&!e.currentSrc&&e.poster)return _(e.poster,e.ownerDocument);const r=e.cloneNode(!1);r.crossOrigin="anonymous",e.currentSrc&&e.currentSrc!==e.src&&(r.src=e.currentSrc);const n=r.ownerDocument;if(n){let s=!0;if(yield B(r,{onError:()=>s=!1,onWarn:t.log.warn}),!s)return e.poster?_(e.poster,e.ownerDocument):r;r.currentTime=e.currentTime,yield new Promise(i=>{r.addEventListener("seeked",i,{once:!0})});const a=n.createElement("canvas");a.width=e.offsetWidth,a.height=e.offsetHeight;try{const i=a.getContext("2d");i&&i.drawImage(r,0,0,a.width,a.height)}catch(i){return t.log.warn("Failed to clone video",i),e.poster?_(e.poster,e.ownerDocument):r}return be(a,t)}return r})}function Et(e,t){return Ze(e)?be(e,t):st(e)?yt(e,t):$(e)?bt(e):Y(e)?St(e,t):e.cloneNode(!1)}function Ct(e){var r;let t=e.sandbox;if(!t){const{ownerDocument:n}=e;try{n&&(t=n.createElement("iframe"),t.id=`__SANDBOX__-${me()}`,t.width="0",t.height="0",t.style.visibility="hidden",t.style.position="fixed",n.body.appendChild(t),(r=t.contentWindow)==null||r.document.write('<!DOCTYPE html><meta charset="UTF-8"><title></title><body>'),e.sandbox=t)}catch(s){e.log.warn("Failed to getSandBox",s)}}return t}const Tt=["width","height","-webkit-text-fill-color"],vt=["stroke","fill"];function Se(e,t,r){const{defaultComputedStyles:n}=r,s=e.nodeName.toLowerCase(),a=V(e)&&s!=="svg",i=a?vt.map(m=>[m,e.getAttribute(m)]).filter(([,m])=>m!==null):[],o=[a&&"svg",s,i.map((m,p)=>`${m}=${p}`).join(","),t].filter(Boolean).join(":");if(n.has(o))return n.get(o);const c=Ct(r),u=c==null?void 0:c.contentWindow;if(!u)return new Map;const l=u==null?void 0:u.document;let d,f;a?(d=l.createElementNS(K,"svg"),f=d.ownerDocument.createElementNS(d.namespaceURI,s),i.forEach(([m,p])=>{f.setAttributeNS(null,m,p)}),d.appendChild(f)):d=f=l.createElement(s),f.textContent=" ",l.body.appendChild(d);const g=u.getComputedStyle(f,t),y=new Map;for(let m=g.length,p=0;p<m;p++){const b=g.item(p);Tt.includes(b)||y.set(b,g.getPropertyValue(b))}return l.body.removeChild(d),n.set(o,y),y}function Ee(e,t,r){var o;const n=new Map,s=[],a=new Map;if(r)for(const c of r)i(c);else for(let c=e.length,u=0;u<c;u++){const l=e.item(u);i(l)}for(let c=s.length,u=0;u<c;u++)(o=a.get(s[u]))==null||o.forEach((l,d)=>n.set(d,l));function i(c){const u=e.getPropertyValue(c),l=e.getPropertyPriority(c),d=c.lastIndexOf("-"),f=d>-1?c.substring(0,d):void 0;if(f){let g=a.get(f);g||(g=new Map,a.set(f,g)),g.set(c,[u,l])}t.get(c)===u&&!l||(f?s.push(f):n.set(c,[u,l]))}return n}function At(e,t,r,n){var d,f,g,y;const{ownerWindow:s,includeStyleProperties:a,currentParentNodeStyle:i}=n,o=t.style,c=s.getComputedStyle(e),u=Se(e,null,n);i==null||i.forEach((m,p)=>{u.delete(p)});const l=Ee(c,u,a);l.delete("transition-property"),l.delete("all"),l.delete("d"),l.delete("content"),r&&(l.delete("margin-top"),l.delete("margin-right"),l.delete("margin-bottom"),l.delete("margin-left"),l.delete("margin-block-start"),l.delete("margin-block-end"),l.delete("margin-inline-start"),l.delete("margin-inline-end"),l.set("box-sizing",["border-box",""])),((d=l.get("background-clip"))==null?void 0:d[0])==="text"&&t.classList.add("______background-clip--text"),ie&&(l.has("font-kerning")||l.set("font-kerning",["normal",""]),(((f=l.get("overflow-x"))==null?void 0:f[0])==="hidden"||((g=l.get("overflow-y"))==null?void 0:g[0])==="hidden")&&((y=l.get("text-overflow"))==null?void 0:y[0])==="ellipsis"&&e.scrollWidth===e.clientWidth&&l.set("text-overflow",["clip",""]));for(let m=o.length,p=0;p<m;p++)o.removeProperty(o.item(p));return l.forEach(([m,p],b)=>{o.setProperty(b,m,p)}),l}function Nt(e,t){(et(e)||tt(e)||ot(e))&&t.setAttribute("value",e.value)}const It=[":before",":after"],kt=[":-webkit-scrollbar",":-webkit-scrollbar-button",":-webkit-scrollbar-thumb",":-webkit-scrollbar-track",":-webkit-scrollbar-track-piece",":-webkit-scrollbar-corner",":-webkit-resizer"];function Dt(e,t,r,n,s){const{ownerWindow:a,svgStyleElement:i,svgStyles:o,currentNodeStyle:c}=n;if(!i||!a)return;function u(l){var S;const d=a.getComputedStyle(e,l);let f=d.getPropertyValue("content");if(!f||f==="none")return;s==null||s(f),f=f.replace(/(')|(")|(counter\(.+\))/g,"");const g=[me()],y=Se(e,l,n);c==null||c.forEach((E,v)=>{y.delete(v)});const m=Ee(d,y,n.includeStyleProperties);m.delete("content"),m.delete("-webkit-locale"),((S=m.get("background-clip"))==null?void 0:S[0])==="text"&&t.classList.add("______background-clip--text");const p=[`content: '${f}';`];if(m.forEach(([E,v],N)=>{p.push(`${N}: ${E}${v?" !important":""};`)}),p.length===1)return;try{t.className=[t.className,...g].join(" ")}catch(E){n.log.warn("Failed to copyPseudoClass",E);return}const b=p.join(`
+  `);let h=o.get(b);h||(h=[],o.set(b,h)),h.push(`.${g[0]}:${l}`)}It.forEach(u),r&&kt.forEach(u)}const Ce=new Set(["symbol"]);function Te(e,t,r,n,s){return C(this,null,function*(){if(k(r)&&(rt(r)||nt(r))||n.filter&&!n.filter(r))return;Ce.has(t.nodeName)||Ce.has(r.nodeName)?n.currentParentNodeStyle=void 0:n.currentParentNodeStyle=n.currentNodeStyle;const a=yield ne(r,n,!1,s);n.isEnable("restoreScrollPosition")&&Pt(e,a),t.appendChild(a)})}function ve(e,t,r,n){return C(this,null,function*(){var a,i;const s=(i=k(e)?(a=e.shadowRoot)==null?void 0:a.firstChild:void 0)!=null?i:e.firstChild;for(let o=s;o;o=o.nextSibling)if(!Ke(o))if(k(o)&&at(o)&&typeof o.assignedNodes=="function"){const c=o.assignedNodes();for(let u=0;u<c.length;u++)yield Te(e,t,c[u],r,n)}else yield Te(e,t,o,r,n)})}function Pt(e,t){if(!H(e)||!H(t))return;const{scrollTop:r,scrollLeft:n}=e;if(!r&&!n)return;const{transform:s}=t.style,a=new DOMMatrix(s),{a:i,b:o,c,d:u}=a;a.a=1,a.b=0,a.c=0,a.d=1,a.translateSelf(-n,-r),a.a=i,a.b=o,a.c=c,a.d=u,t.style.transform=a.toString()}function Rt(e,t){const{backgroundColor:r,width:n,height:s,style:a}=t,i=e.style;if(r&&i.setProperty("background-color",r,"important"),n&&i.setProperty("width",`${n}px`,"important"),s&&i.setProperty("height",`${s}px`,"important"),a)for(const o in a)i[o]=a[o]}const Ut=/^[\w-:]+$/;function ne(e,t,r=!1,n){return C(this,null,function*(){var c,u,l,d;const{ownerDocument:s,ownerWindow:a,fontFamilies:i}=t;if(s&&Qe(e))return n&&/\S/.test(e.data)&&n(e.data),s.createTextNode(e.data);if(s&&a&&k(e)&&(H(e)||V(e))){const f=yield Et(e,t);if(t.isEnable("removeAbnormalAttributes")){const h=f.getAttributeNames();for(let S=h.length,E=0;E<S;E++){const v=h[E];Ut.test(v)||f.removeAttribute(v)}}const g=t.currentNodeStyle=At(e,f,r,t);r&&Rt(f,t);let y=!1;if(t.isEnable("copyScrollbar")){const h=[(c=g.get("overflow-x"))==null?void 0:c[0],(u=g.get("overflow-y"))==null?void 0:u[0]];y=h.includes("scroll")||(h.includes("auto")||h.includes("overlay"))&&(e.scrollHeight>e.clientHeight||e.scrollWidth>e.clientWidth)}const m=(l=g.get("text-transform"))==null?void 0:l[0],p=he((d=g.get("font-family"))==null?void 0:d[0]),b=p?h=>{m==="uppercase"?h=h.toUpperCase():m==="lowercase"?h=h.toLowerCase():m==="capitalize"&&(h=h[0].toUpperCase()+h.substring(1)),p.forEach(S=>{let E=i.get(S);E||i.set(S,E=new Set),h.split("").forEach(v=>E.add(v))})}:void 0;return Dt(e,f,y,t,b),Nt(e,f),Y(e)||(yield ve(e,f,t,b)),f}const o=e.cloneNode(!1);return yield ve(e,o,t),o})}function Ae(e){if(e.ownerDocument=void 0,e.ownerWindow=void 0,e.svgStyleElement=void 0,e.svgDefsElement=void 0,e.svgStyles.clear(),e.defaultComputedStyles.clear(),e.sandbox){try{e.sandbox.remove()}catch(t){e.log.warn("Failed to destroyContext",t)}e.sandbox=void 0}e.workers=[],e.fontFamilies.clear(),e.fontCssTexts.clear(),e.requests.clear(),e.tasks=[]}function _t(e){const o=e,{url:t,timeout:r,responseType:n}=o,s=Oe(o,["url","timeout","responseType"]),a=new AbortController,i=r?setTimeout(()=>a.abort(),r):void 0;return fetch(t,P({signal:a.signal},s)).then(c=>{if(!c.ok)throw new Error("Failed fetch, not 2xx response",{cause:c});switch(n){case"arrayBuffer":return c.arrayBuffer();case"dataUrl":return c.blob().then(ft);case"text":default:return c.text()}}).finally(()=>clearTimeout(i))}function z(e,t){const{url:r,requestType:n="text",responseType:s="text",imageDom:a}=t;let i=r;const{timeout:o,acceptOfImage:c,requests:u,fetchFn:l,fetch:{requestInit:d,bypassingCache:f,placeholderImage:g},font:y,workers:m,fontFamilies:p}=e;n==="image"&&(G||te)&&e.drawImageCount++;let b=u.get(r);if(!b){f&&f instanceof RegExp&&f.test(i)&&(i+=(/\?/.test(i)?"&":"?")+new Date().getTime());const h=n.startsWith("font")&&y&&y.minify,S=new Set;h&&n.split(";")[1].split(",").forEach(F=>{p.has(F)&&p.get(F).forEach(x=>S.add(x))});const E=h&&S.size,v=P({url:i,timeout:o,responseType:E?"arrayBuffer":s,headers:n==="image"?{accept:c}:void 0},d);b={type:n,resolve:void 0,reject:void 0,response:null},b.response=C(this,null,function*(){if(l&&n==="image"){const N=yield l(r);if(N)return N}return!G&&r.startsWith("http")&&m.length?new Promise((N,F)=>{m[u.size&m.length-1].postMessage(P({rawUrl:r},v)),b.resolve=N,b.reject=F}):_t(v)}).catch(N=>{if(u.delete(r),n==="image"&&g)return e.log.warn("Failed to fetch image base64, trying to use placeholder image",i),typeof g=="string"?g:g(a);throw N}),u.set(r,b)}return b.response}function Ne(e,t,r,n){return C(this,null,function*(){if(!Ie(e))return e;for(const[s,a]of Ft(e,t))try{const i=yield z(r,{url:a,requestType:n?"image":"text",responseType:"dataUrl"});e=e.replace(xt(s),`$1${i}$3`)}catch(i){r.log.warn("Failed to fetch css data url",s,i)}return e})}function Ie(e){return/url\((['"]?)([^'"]+?)\1\)/.test(e)}const ke=/url\((['"]?)([^'"]+?)\1\)/g;function Ft(e,t){const r=[];return e.replace(ke,(n,s,a)=>(r.push([a,ce(a,t)]),n)),r.filter(([n])=>!re(n))}function xt(e){const t=e.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1");return new RegExp(`(url\\(['"]?)(${t})(['"]?\\))`,"g")}const $t=["background-image","border-image-source","-webkit-border-image","-webkit-mask-image","list-style-image"];function Bt(e,t){return $t.map(r=>{const n=e.getPropertyValue(r);return!n||n==="none"?null:((G||te)&&t.drawImageCount++,Ne(n,null,t,!0).then(s=>{!s||n===s||e.setProperty(r,s,e.getPropertyPriority(r))}))}).filter(Boolean)}function Mt(e,t){if($(e)){const r=e.currentSrc||e.src;if(!re(r))return[z(t,{url:r,imageDom:e,requestType:"image",responseType:"dataUrl"}).then(n=>{n&&(e.srcset="",e.dataset.originalSrc=r,e.src=n||"")})];(G||te)&&t.drawImageCount++}else if(V(e)&&!re(e.href.baseVal)){const r=e.href.baseVal;return[z(t,{url:r,imageDom:e,requestType:"image",responseType:"dataUrl"}).then(n=>{n&&(e.dataset.originalSrc=r,e.href.baseVal=n||"")})]}return[]}function Lt(e,t){var o;const{ownerDocument:r,svgDefsElement:n}=t,s=(o=e.getAttribute("href"))!=null?o:e.getAttribute("xlink:href");if(!s)return[];const[a,i]=s.split("#");if(i){const c=`#${i}`,u=r==null?void 0:r.querySelector(`svg ${c}`);if(a&&e.setAttribute("href",c),n!=null&&n.querySelector(c))return[];if(u)return n==null||n.appendChild(u.cloneNode(!0)),[];if(a)return[z(t,{url:a,responseType:"text"}).then(l=>{n==null||n.insertAdjacentHTML("beforeend",l)})]}return[]}function De(e,t){const{tasks:r}=t;k(e)&&(($(e)||le(e))&&r.push(...Mt(e,t)),Je(e)&&r.push(...Lt(e,t))),H(e)&&r.push(...Bt(e.style,t)),e.childNodes.forEach(n=>{De(n,t)})}function Ot(e,t){return C(this,null,function*(){const{ownerDocument:r,svgStyleElement:n,fontFamilies:s,fontCssTexts:a,tasks:i,font:o}=t;if(!(!r||!n||!s.size))if(o&&o.cssText){const c=Re(o.cssText,t);n.appendChild(r.createTextNode(`${c}
+`))}else{const c=Array.from(r.styleSheets).filter(l=>{try{return"cssRules"in l&&!!l.cssRules.length}catch(d){return t.log.warn(`Error while reading CSS rules from ${l.href}`,d),!1}});yield Promise.all(c.flatMap(l=>Array.from(l.cssRules).map((d,f)=>C(this,null,function*(){if(Ye(d)){let g=f+1;const y=d.href;let m="";try{m=yield z(t,{url:y,requestType:"text",responseType:"text"})}catch(b){t.log.warn(`Error fetch remote css import from ${y}`,b)}const p=m.replace(ke,(b,h,S)=>b.replace(S,ce(S,y)));for(const b of qt(p))try{l.insertRule(b,b.startsWith("@import")?g+=1:l.cssRules.length)}catch(h){t.log.warn("Error inserting rule from remote css import",{rule:b,error:h})}}})))),c.flatMap(l=>Array.from(l.cssRules)).filter(l=>{var d;return Ge(l)&&Ie(l.style.getPropertyValue("src"))&&((d=he(l.style.getPropertyValue("font-family")))==null?void 0:d.some(f=>s.has(f)))}).forEach(l=>{const d=l,f=a.get(d.cssText);f?n.appendChild(r.createTextNode(`${f}
+`)):i.push(Ne(d.cssText,d.parentStyleSheet?d.parentStyleSheet.href:null,t).then(g=>{g=Re(g,t),a.set(d.cssText,g),n.appendChild(r.createTextNode(`${g}
+`))}))})}})}const jt=/(\/\*[\s\S]*?\*\/)/g,Pe=/((@.*?keyframes [\s\S]*?){([\s\S]*?}\s*?)})/gi;function qt(e){if(e==null)return[];const t=[];let r=e.replace(jt,"");for(;;){const a=Pe.exec(r);if(!a)break;t.push(a[0])}r=r.replace(Pe,"");const n=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi,s=new RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");for(;;){let a=n.exec(r);if(a)s.lastIndex=n.lastIndex;else if(a=s.exec(r),a)n.lastIndex=s.lastIndex;else break;t.push(a[0])}return t}const Wt=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,Vt=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function Re(e,t){const{font:r}=t,n=r?r==null?void 0:r.preferredFormat:void 0;return n?e.replace(Vt,s=>{for(;;){const[a,,i]=Wt.exec(s)||[];if(!i)return"";if(i===n)return`src: ${a};`}}):e}function Ue(e,t){return C(this,null,function*(){const r=yield D(e,t);if(k(r.node)&&V(r.node))return r.node;const{ownerDocument:n,log:s,tasks:a,svgStyleElement:i,svgDefsElement:o,svgStyles:c,font:u,progress:l,autoDestruct:d,onCloneNode:f,onEmbedNode:g,onCreateForeignObjectSvg:y}=r;s.time("clone node");const m=yield ne(r.node,r,!0);if(i&&n){let E="";c.forEach((v,N)=>{E+=`${v.join(`,
+`)} {
+  ${N}
+}
+`}),i.appendChild(n.createTextNode(E))}s.timeEnd("clone node"),yield f==null?void 0:f(m),u!==!1&&k(m)&&(s.time("embed web font"),yield Ot(m,r),s.timeEnd("embed web font")),s.time("embed node"),De(m,r);const p=a.length;let b=0;const h=()=>C(this,null,function*(){for(;;){const E=a.pop();if(!E)break;try{yield E}catch(v){r.log.warn("Failed to run task",v)}l==null||l(++b,p)}});l==null||l(b,p),yield Promise.all([...Array.from({length:4})].map(h)),s.timeEnd("embed node"),yield g==null?void 0:g(m);const S=Ht(m,r);return o&&S.insertBefore(o,S.children[0]),i&&S.insertBefore(i,S.children[0]),d&&Ae(r),yield y==null?void 0:y(S),S})}function Ht(e,t){const{width:r,height:n}=t,s=ue(r,n,e.ownerDocument),a=s.ownerDocument.createElementNS(s.namespaceURI,"foreignObject");return a.setAttributeNS(null,"x","0%"),a.setAttributeNS(null,"y","0%"),a.setAttributeNS(null,"width","100%"),a.setAttributeNS(null,"height","100%"),a.append(e),s.appendChild(a),s}function Q(e,t){return C(this,null,function*(){var i;const r=yield D(e,t),n=yield Ue(r),s=fe(n,r.isEnable("removeControlCharacter"));r.autoDestruct||(r.svgStyleElement=ye(r.ownerDocument),r.svgDefsElement=(i=r.ownerDocument)==null?void 0:i.createElementNS(K,"defs"),r.svgStyles.clear());const a=_(s,n.ownerDocument);return yield wt(a,r)})}function zt(e,t){return C(this,null,function*(){const r=yield D(e,t),{log:n,type:s,quality:a,dpi:i}=r,o=yield Q(r);n.time("canvas to blob");const c=yield ct(o,s,a);if(["image/png","image/jpeg"].includes(s)&&i){const u=yield dt(c.slice(0,33));let l=new Uint8Array(u);return s==="image/png"?l=oe(l,i):s==="image/jpeg"&&(l=T(l,i)),n.timeEnd("canvas to blob"),new Blob([l,c.slice(33)],{type:s})}return n.timeEnd("canvas to blob"),c})}function M(e,t){return C(this,null,function*(){const r=yield D(e,t),{log:n,quality:s,type:a,dpi:i}=r,o=yield Q(r);n.time("canvas to data url");let c=o.toDataURL(a,s);if(["image/png","image/jpeg"].includes(a)&&i&&se&&ze){const[u,l]=c.split(",");let d=0,f=!1;if(a==="image/png"){const S=Ve(l);S>=0?(d=Math.ceil((S+28)/3)*4,f=!0):d=33/3*4}else a==="image/jpeg"&&(d=18/3*4);const g=l.substring(0,d),y=l.substring(d),m=window.atob(g),p=new Uint8Array(m.length);for(let S=0;S<p.length;S++)p[S]=m.charCodeAt(S);const b=a==="image/png"?oe(p,i,f):T(p,i),h=window.btoa(String.fromCharCode(...b));c=[u,",",h,y].join("")}return n.timeEnd("canvas to data url"),c})}function _e(e,t){return C(this,null,function*(){const r=yield D(e,t),{width:n,height:s,ownerDocument:a}=r,i=yield M(r),o=ue(n,s,a),c=o.ownerDocument.createElementNS(o.namespaceURI,"image");return c.setAttributeNS(null,"href",i),c.setAttributeNS(null,"height","100%"),c.setAttributeNS(null,"width","100%"),o.appendChild(c),fe(o,r.isEnable("removeControlCharacter"))})}function Xt(e,t){return C(this,null,function*(){const r=yield D(e,t),{ownerDocument:n,width:s,height:a,scale:i,type:o}=r,c=o==="image/svg+xml"?yield _e(r):yield M(r),u=_(c,n);return u.width=Math.floor(s*i),u.height=Math.floor(a*i),u.style.width=`${s}px`,u.style.height=`${a}px`,u})}function Gt(e,t){return C(this,null,function*(){return M(yield D(e,L(P({},t),{type:"image/jpeg"})))})}function Yt(e,t){return C(this,null,function*(){const r=yield D(e,t),n=yield Q(r);return n.getContext("2d").getImageData(0,0,n.width,n.height).data})}function Jt(e,t){return C(this,null,function*(){return M(yield D(e,L(P({},t),{type:"image/png"})))})}function Kt(e,t){return C(this,null,function*(){return M(yield D(e,L(P({},t),{type:"image/webp"})))})}w.createContext=pe,w.destroyContext=Ae,w.domToBlob=zt,w.domToCanvas=Q,w.domToDataUrl=M,w.domToForeignObjectSvg=Ue,w.domToImage=Xt,w.domToJpeg=Gt,w.domToPixel=Yt,w.domToPng=Jt,w.domToSvg=_e,w.domToWebp=Kt,w.loadMedia=B,w.waitUntilLoad=ge,Object.defineProperty(w,Symbol.toStringTag,{value:"Module"})});
+</script>
 </head>
-<body class="bg-[#f4f5f7] dark:bg-slate-950 text-slate-800 dark:text-slate-100 min-h-screen md:h-screen md:overflow-hidden flex flex-col md:flex-row">
-
-    <!-- Backdrop untuk Drawer Mobile/Tablet -->
-    <div id="mobile-drawer-backdrop" onclick="closeMobilePanels()" class="fixed inset-0 bg-slate-900/45 backdrop-blur-[1px] z-30 hidden md:hidden"></div>
+<body class="bg-[#f4f5f7] dark:bg-slate-950 text-slate-800 dark:text-slate-100 h-screen overflow-hidden flex">
 
     <!-- 1. SIDEBAR IKON KIRI -->
-    <aside id="left-icon-sidebar" class="fixed md:static inset-y-0 left-0 w-16 bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 flex flex-col items-center py-4 justify-between shrink-0 z-40 -translate-x-full md:translate-x-0 transition-transform duration-200">
+    <aside class="w-16 bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 flex flex-col items-center py-4 justify-between shrink-0 z-30">
         <div class="flex flex-col items-center gap-4">
             <div class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-indigo-600 via-violet-500 to-pink-500 text-white flex items-center justify-center shadow-md">
                 <i data-lucide="sparkles" class="w-5 h-5"></i>
             </div>
-            <button onclick="setMobilePane('preview');closeMobilePanels();" class="w-11 h-11 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 flex items-center justify-center" title="Editor">
+            <button onclick="showToast('Mode Editor aktif')" class="w-11 h-11 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 flex items-center justify-center" title="Editor">
                 <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
             </button>
-            <button onclick="openProjectModal();closeMobilePanels();" class="w-11 h-11 rounded-xl text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center transition" title="Dashboard Project">
+            <button onclick="openProjectModal()" class="w-11 h-11 rounded-xl text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center transition" title="Dashboard Project">
                 <i data-lucide="folder-kanban" class="w-5 h-5"></i>
             </button>
-            <button onclick="openCharacterModal(false);closeMobilePanels();" class="w-11 h-11 rounded-xl text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center transition" title="Manajer Karakter">
+            <button onclick="openCharacterModal(false)" class="w-11 h-11 rounded-xl text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center transition" title="Manajer Karakter">
                 <i data-lucide="users" class="w-5 h-5"></i>
             </button>
         </div>
@@ -64,78 +98,79 @@
                 <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
             </button>
         </div>
+        <button type="button" id="mobile-toggle" onclick="this.textContent=document.body.classList.toggle('show-preview')?'Edit':'Preview'" class="hidden px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold">Preview</button>
     </aside>
 
     <!-- 2. PANEL EDITOR KIRI -->
-    <section id="editor-panel" class="fixed md:static inset-y-0 left-0 w-[88vw] max-w-[370px] md:w-[340px] lg:w-[370px] bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 flex flex-col shrink-0 z-40 -translate-x-full md:translate-x-0 transition-transform duration-200">
+    <section class="w-[340px] lg:w-[370px] bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 flex flex-col shrink-0 z-20">
         <div class="px-4 py-3 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
-            <div class="flex items-center gap-2">
-                <button type="button" onclick="toggleLeftIconSidebar()" class="md:hidden p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300" title="Menu">
-                    <i data-lucide="panel-left" class="w-4 h-4"></i>
-                </button>
-                <div>
-                    <h1 class="font-bold text-sm tracking-tight">AU Studio Pro</h1>
-                    <p class="text-[11px] text-slate-400">iOS Mockup & Export Studio</p>
-                </div>
+            <div>
+                <h1 class="font-bold text-sm tracking-tight">AU Studio Pro</h1>
+                <p class="text-[11px] text-slate-400">iOS Mockup & Export Studio</p>
             </div>
-            <div class="flex items-center gap-1.5">
-                <button onclick="openCharacterModal(false)" class="px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 text-[11px] font-semibold flex items-center gap-1">
-                    <i data-lucide="users" class="w-3.5 h-3.5 text-indigo-500"></i> Karakter
-                </button>
-                <button type="button" onclick="setMobilePane('preview')" class="md:hidden p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500" title="Lihat Preview">
-                    <i data-lucide="x" class="w-4 h-4"></i>
-                </button>
-            </div>
+            <button onclick="openCharacterModal(false)" class="px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 text-[11px] font-semibold flex items-center gap-1">
+                <i data-lucide="users" class="w-3.5 h-3.5 text-indigo-500"></i> Karakter
+            </button>
         </div>
-        <div class="flex-1 overflow-y-auto p-4 space-y-4">
-            <!-- Platform Selector -->
-            <div class="space-y-1.5">
-                <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Platform</div>
+
+        <div class="flex-1 overflow-y-auto p-4 space-y-5">
+            <!-- PLATFORM (DI ATAS) -->
+            <div>
+                <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-2">Platform</div>
                 <div id="platform-grid" class="grid grid-cols-4 gap-1.5"></div>
             </div>
 
-            <!-- Type Selector -->
-            <div class="space-y-1.5">
-                <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Tipe Tampilan</div>
+            <!-- TYPE (DI BAWAH PLATFORM) -->
+            <div>
+                <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-2">Type</div>
                 <div id="type-grid" class="grid grid-cols-4 gap-1.5"></div>
             </div>
 
-            <!-- Status Bar -->
-            <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700 space-y-2">
-                <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Status Bar</div>
+            <div class="h-px bg-slate-100 dark:bg-slate-800"></div>
+
+            <!-- DYNAMIC EDITOR -->
+            <div id="dynamic-editor" class="space-y-4"></div>
+
+            <div class="h-px bg-slate-100 dark:bg-slate-800"></div>
+
+            <!-- STATUS BAR -->
+            <div class="space-y-2.5">
+                <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Status Bar HP</div>
                 <div class="grid grid-cols-2 gap-2">
-                    <input id="sb-time" type="text" oninput="updateStatusBar()" placeholder="09:41" class="text-xs rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5">
-                    <input id="sb-battery" type="number" min="1" max="100" oninput="updateStatusBar()" placeholder="96" class="text-xs rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5">
+                    <div>
+                        <label class="text-[10px] text-slate-400">Jam</label>
+                        <input id="sb-time" type="text" oninput="updateStatusBar()" class="w-full mt-0.5 text-xs rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-1.5">
+                    </div>
+                    <div>
+                        <label class="text-[10px] text-slate-400">Baterai (%)</label>
+                        <input id="sb-battery" type="number" min="1" max="100" oninput="updateStatusBar()" class="w-full mt-0.5 text-xs rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-1.5">
+                    </div>
                 </div>
             </div>
-
-            <!-- Dynamic Editor -->
-            <div id="dynamic-editor"></div>
         </div>
     </section>
 
     <!-- 3. AREA KANVAS KANAN -->
-    <main class="flex-1 flex flex-col min-w-0 min-h-0 relative bg-[#eef0f3] dark:bg-slate-950 pb-16 md:pb-0">
+    <main class="flex-1 flex flex-col min-w-0 relative bg-[#eef0f3] dark:bg-slate-950">
         <!-- Multi-View Tabs -->
-        <header class="h-12 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-2.5 md:px-3 flex items-center gap-1.5 md:gap-2 shrink-0">
-            <button type="button" onclick="toggleMobileEditorDrawer()" class="md:hidden w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-indigo-50 hover:text-indigo-600 flex items-center justify-center shrink-0" title="Buka Editor">
-                <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
-            </button>
+        <header class="h-12 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-3 flex items-center gap-2 shrink-0">
             <div id="view-tabs-container" class="flex-1 flex items-center gap-1.5 overflow-x-auto no-scrollbar"></div>
             <button onclick="saveCurrentViewToProject()" class="px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-indigo-50 hover:text-indigo-600 text-[11px] font-semibold flex items-center gap-1 shrink-0 transition" title="Simpan ke Project">
                 <i data-lucide="folder-plus" class="w-3.5 h-3.5"></i>
                 <span class="hidden sm:inline">Simpan Project</span>
             </button>
+            <button type="button" onclick="backupData()" title="Unduh semua data" class="px-2 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold shrink-0 flex items-center">Backup</button>
+            <label title="Muat file backup" class="px-2 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold shrink-0 flex items-center cursor-pointer">Pulihkan<input type="file" accept=".json,application/json" onchange="restoreData(this)" class="hidden"></label>
             <button onclick="addNewView()" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-indigo-100 hover:text-indigo-600 flex items-center justify-center shrink-0 transition" title="Tambah Adegan Baru">
                 <i data-lucide="plus" class="w-4 h-4"></i>
             </button>
         </header>
 
         <!-- Phone Preview Area -->
-        <div id="preview-scroll-area" class="flex-1 overflow-auto flex items-start justify-center p-3 sm:p-6 relative">
-            <div id="phone-scale-wrap" class="transition-transform duration-150 origin-top my-auto flex items-center justify-center">
+        <div id="preview-area" class="flex-1 min-h-0 overflow-hidden flex items-center justify-center pb-20 relative">
+            <div id="phone-scale-wrap" class="shrink-0 transition-transform duration-150 origin-center">
                 <div id="phone-frame" class="bg-slate-900 p-[11px] rounded-[46px] shadow-2xl border border-slate-700/60 transition-all">
-                    <div id="phone-screen" class="w-[340px] sm:w-[360px] h-[700px] sm:h-[740px] bg-white rounded-[36px] overflow-hidden flex flex-col relative">
+                    <div id="phone-screen" class="w-[360px] h-[740px] bg-white rounded-[36px] overflow-hidden flex flex-col relative">
                         <!-- Rendered by JS -->
                     </div>
                 </div>
@@ -143,33 +178,29 @@
         </div>
 
         <!-- Bottom Floating Toolbar -->
-        <div class="fixed md:absolute bottom-3 md:bottom-5 left-1/2 -translate-x-1/2 w-[calc(100%-1.25rem)] max-w-fit bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border border-slate-200 dark:border-slate-700 rounded-2xl shadow-xl px-2 py-1.5 md:px-2.5 md:py-2 flex items-center justify-center gap-1.5 md:gap-2 z-30 safe-bottom">
-            <button type="button" onclick="toggleMobileEditorDrawer()" class="md:hidden px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-xs font-semibold flex items-center gap-1.5">
-                <i data-lucide="pencil" class="w-4 h-4 text-indigo-600"></i> Editor
-            </button>
-            <div class="md:hidden w-px h-5 bg-slate-200 dark:bg-slate-700"></div>
+        <div class="absolute bottom-5 left-1/2 -translate-x-1/2 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border border-slate-200 dark:border-slate-700 rounded-2xl shadow-xl px-2.5 py-2 flex items-center gap-2 z-30">
             <button onclick="togglePreviewPopover()" class="px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-xs font-semibold flex items-center gap-1.5">
                 <i data-lucide="sliders-horizontal" class="w-4 h-4 text-slate-600 dark:text-slate-300"></i> Preview
             </button>
             <div class="w-px h-5 bg-slate-200 dark:bg-slate-700"></div>
-            <button onclick="openExportModal()" class="px-3.5 md:px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold flex items-center gap-1.5 shadow-sm shadow-indigo-300 dark:shadow-none">
+            <button id="btn-capture" onclick="capturePreview()" title="Simpan sesuai preview" class="px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-xs font-semibold flex items-center gap-1.5">
+                <i data-lucide="camera" class="w-4 h-4"></i> Capture
+            </button>
+            <button onclick="openExportModal()" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold flex items-center gap-1.5 shadow-sm shadow-indigo-300 dark:shadow-none">
                 <i data-lucide="download" class="w-4 h-4"></i>
-                <span id="export-btn-label" class="max-w-[140px] sm:max-w-[220px] truncate">Export PNG</span>
+                <span id="export-btn-label">Export PNG</span>
             </button>
         </div>
 
         <!-- POPOVER PENGATURAN PREVIEW -->
-        <div id="preview-popover" class="hidden fixed md:absolute bottom-20 left-1/2 -translate-x-1/2 w-[calc(100%-2rem)] max-w-[310px] max-h-[70vh] overflow-y-auto bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-3xl shadow-2xl z-40">
-            <div class="sticky top-0 z-10 px-4 py-3 bg-white/95 dark:bg-slate-900/95 backdrop-blur-sm border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
+        <div id="preview-popover" class="hidden absolute bottom-20 left-1/2 -translate-x-1/2 w-[310px] max-h-[calc(100%-6rem)] overflow-y-auto overscroll-contain bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-3xl shadow-2xl p-4 z-40 space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-2.5">
                 <div>
                     <h3 class="font-bold text-sm">Preview</h3>
-                    <p class="text-[10px] text-slate-400">Scroll untuk opsi lainnya</p>
+                    <p class="text-[11px] text-slate-400">Size, appearance, and OS</p>
                 </div>
-                <button type="button" onclick="togglePreviewPopover()" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500" title="Tutup Preview">
-                    <i data-lucide="x" class="w-4 h-4"></i>
-                </button>
+                <button onclick="togglePreviewPopover()" class="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="x" class="w-4 h-4"></i></button>
             </div>
-            <div class="p-4 space-y-4">
 
             <!-- OS -->
             <div>
@@ -230,14 +261,13 @@
                 <label class="flex items-center justify-between cursor-pointer"><span>Message times</span><input id="tog-times" type="checkbox" checked onchange="togglePreviewSetting('showTimes', this.checked)" class="accent-indigo-600 w-4 h-4"></label>
                 <label class="flex items-center justify-between cursor-pointer"><span>Keyboard</span><input id="tog-kb" type="checkbox" onchange="togglePreviewSetting('showKeyboard', this.checked)" class="accent-indigo-600 w-4 h-4"></label>
             </div>
-            </div>
         </div>
     </main>
 
     <!-- MODAL EXPORT PNG -->
     <div id="export-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4">
-        <div class="bg-white dark:bg-slate-900 rounded-3xl w-full max-w-lg max-h-[90vh] flex flex-col shadow-2xl border border-slate-200 dark:border-slate-700 overflow-hidden">
-            <div class="px-5 py-4 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between shrink-0">
+        <div class="bg-white dark:bg-slate-900 rounded-3xl w-full max-w-lg max-h-[90vh] overflow-y-auto overscroll-contain shadow-2xl border border-slate-200 dark:border-slate-700">
+            <div class="px-5 py-4 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
                 <div class="flex items-center gap-3">
                     <div class="w-10 h-10 rounded-xl bg-indigo-50 dark:bg-indigo-950 text-indigo-600 flex items-center justify-center"><i data-lucide="download" class="w-5 h-5"></i></div>
                     <div>
@@ -248,23 +278,7 @@
                 <button onclick="closeExportModal()" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="x" class="w-4 h-4"></i></button>
             </div>
 
-            <div class="p-5 space-y-4 overflow-y-auto flex-1">
-                <!-- Gambar Capture Preview (persis ukuran yang akan disimpan) -->
-                <div class="p-3 rounded-2xl bg-slate-100 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 space-y-2">
-                    <div class="flex items-center justify-between text-[11px]">
-                        <span class="font-bold text-slate-700 dark:text-slate-200 flex items-center gap-1.5">
-                            <i data-lucide="image" class="w-3.5 h-3.5 text-indigo-500"></i> Preview Capture
-                        </span>
-                        <button type="button" onclick="refreshExportCapturePreview()" class="text-indigo-600 font-semibold hover:underline">Refresh</button>
-                    </div>
-                    <div class="w-full h-56 rounded-xl bg-[#e5e7eb] dark:bg-slate-950 flex items-center justify-center overflow-hidden p-2">
-                        <img id="export-capture-img" alt="Capture preview" class="max-w-full max-h-full object-contain rounded-lg shadow-sm hidden">
-                        <div id="export-capture-loading" class="text-xs text-slate-500 flex items-center gap-2">
-                            <i data-lucide="loader-2" class="w-4 h-4 animate-spin"></i> Menyiapkan capture...
-                        </div>
-                    </div>
-                </div>
-
+            <div class="p-5 space-y-4">
                 <div class="flex items-center justify-between text-xs">
                     <span class="font-bold text-slate-700 dark:text-slate-200">Output size <span id="export-size-summary" class="font-normal text-slate-500 ml-1"></span></span>
                     <button onclick="toggleExportMore()" id="export-more-btn" class="text-indigo-600 font-semibold">More</button>
@@ -343,7 +357,8 @@
                             Foto<input type="file" accept="image/*" onchange="handleNewCharPhoto(event)" class="hidden">
                         </label>
                     </div>
-                    <button onclick="addCharFromModal()" class="w-full py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">+ Simpan Karakter</button>
+                    <button id="nc-cancel" onclick="fillCharForm(null)" class="hidden w-full py-1 text-xs font-semibold text-slate-500">Batal edit</button>
+                    <button id="nc-save" onclick="addCharFromModal()" class="w-full py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">+ Simpan Karakter</button>
                 </div>
 
                 <!-- Filter Platform Karakter -->
@@ -678,9 +693,45 @@
         let charModalPickMode = false;
 
         // --- STORAGE ---
+        function idb(mode, run) {
+            return new Promise((res, rej) => {
+                const o = indexedDB.open('au_studio', 1);
+                o.onupgradeneeded = () => o.result.createObjectStore('kv');
+                o.onerror = () => rej(o.error);
+                o.onsuccess = () => {
+                    const tx = o.result.transaction('kv', mode), r = run(tx.objectStore('kv'));
+                    tx.oncomplete = () => { o.result.close(); res(r.result); };
+                    tx.onerror = tx.onabort = () => { o.result.close(); rej(tx.error); };
+                };
+            });
+        }
+        function backupData() {
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(new Blob([JSON.stringify(appState)], { type: 'application/json' }));
+            a.download = `au_backup_${new Date().toLocaleDateString('en-CA')}.json`;
+            a.click();
+            setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+        }
+        async function restoreData(input) {
+            const file = input.files[0];
+            input.value = '';
+            if (!file) return;
+            try {
+                const data = JSON.parse(await file.text());
+                if (!Array.isArray(data.views) || !data.views.length) throw new Error('bukan backup');
+                if (!confirm('Ganti semua data di device ini dengan isi backup?')) return;
+                const raw = JSON.stringify(data);
+                try { localStorage.setItem('au_studio_pro_v2', raw); }
+                catch (e) { localStorage.removeItem('au_studio_pro_v2'); }
+                await idb('readwrite', st => st.put(raw, 'state'));
+                location.reload();
+            } catch (e) {
+                showToast('Gagal memuat file backup.');
+            }
+        }
         function loadState() {
             try {
-                const raw = localStorage.getItem('au_studio_pro_v2');
+                const raw = window.__saved || localStorage.getItem('au_studio_pro_v2');
                 if (raw) {
                     const parsed = JSON.parse(raw);
                     if (parsed && Array.isArray(parsed.views) && parsed.views.length) {
@@ -698,7 +749,10 @@
             }
         }
         function saveState() {
-            try { localStorage.setItem('au_studio_pro_v2', JSON.stringify(appState)); } catch (e) {}
+            const raw = JSON.stringify(appState);
+            try { localStorage.setItem('au_studio_pro_v2', raw); }
+            catch (e) { try { localStorage.removeItem('au_studio_pro_v2'); } catch (x) {} }
+            idb('readwrite', st => st.put(raw, 'state')).catch(() => showToast('Gagal menyimpan otomatis.'));
         }
 
         function getActiveView() {
@@ -732,40 +786,6 @@
         }
         function toggleAppDark() {
             document.documentElement.classList.toggle('dark');
-        }
-        function syncMobileDrawerUI(editorOpen, iconOpen = false) {
-            const panel = document.getElementById('editor-panel');
-            const iconSide = document.getElementById('left-icon-sidebar');
-            const backdrop = document.getElementById('mobile-drawer-backdrop');
-            if (!panel || !backdrop) return;
-            const isDesktop = window.innerWidth >= 768;
-            if (isDesktop) {
-                panel.classList.remove('-translate-x-full');
-                panel.classList.remove('left-16');
-                if (iconSide) iconSide.classList.remove('-translate-x-full');
-                backdrop.classList.add('hidden');
-                return;
-            }
-            if (iconSide) iconSide.classList.toggle('-translate-x-full', !iconOpen);
-            panel.classList.toggle('left-16', iconOpen && !editorOpen);
-            panel.classList.toggle('-translate-x-full', !editorOpen);
-            backdrop.classList.toggle('hidden', !(editorOpen || iconOpen));
-        }
-        function toggleMobileEditorDrawer() {
-            const panel = document.getElementById('editor-panel');
-            const isClosed = panel?.classList.contains('-translate-x-full');
-            syncMobileDrawerUI(!!isClosed, false);
-        }
-        function toggleLeftIconSidebar() {
-            const iconSide = document.getElementById('left-icon-sidebar');
-            const isClosed = iconSide?.classList.contains('-translate-x-full');
-            syncMobileDrawerUI(false, !!isClosed);
-        }
-        function setMobilePane(pane) {
-            syncMobileDrawerUI(pane === 'editor', false);
-        }
-        function closeMobilePanels() {
-            syncMobileDrawerUI(false, false);
         }
 
         // --- TABS ---
@@ -1082,9 +1102,7 @@
         }
         function renderTypeGrid() {
             const v = getActiveView();
-            const wrap = document.getElementById('type-grid');
-            if (!wrap) return;
-            wrap.innerHTML = TYPES.map(t => {
+            document.getElementById('type-grid').innerHTML = TYPES.map(t => {
                 const active = v.type === t.id;
                 return `<button onclick="setType('${t.id}')" class="flex flex-col items-center justify-center gap-1 py-2 px-1 rounded-xl border text-[10px] font-semibold transition ${active ? 'bg-indigo-50 dark:bg-indigo-950/60 border-indigo-400 text-indigo-700 dark:text-indigo-300' : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-50'}">
                     <i data-lucide="${t.icon}" class="w-4 h-4"></i>
@@ -1095,9 +1113,7 @@
         }
         function renderPlatformGrid() {
             const v = getActiveView();
-            const wrap = document.getElementById('platform-grid');
-            if (!wrap) return;
-            wrap.innerHTML = PLATFORMS.map(p => {
+            document.getElementById('platform-grid').innerHTML = PLATFORMS.map(p => {
                 const active = v.platform === p.id;
                 return `<button onclick="setPlatform('${p.id}')" class="flex flex-col items-center justify-center gap-1 py-2 px-1 rounded-xl border text-[10px] font-semibold transition ${active ? 'bg-indigo-50 dark:bg-indigo-950/60 border-indigo-400 text-indigo-700 dark:text-indigo-300' : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-50'}">
                     <i data-lucide="${p.icon}" class="w-4 h-4 ${p.color}"></i>
@@ -1111,29 +1127,108 @@
 
         function syncStatusBarInputs() {
             const sb = getActiveView().statusBar;
-            const timeEl = document.getElementById('sb-time');
-            const batEl = document.getElementById('sb-battery');
-            if (timeEl) timeEl.value = sb.time;
-            if (batEl) batEl.value = sb.battery;
+            document.getElementById('sb-time').value = sb.time;
+            document.getElementById('sb-battery').value = sb.battery;
         }
         function updateStatusBar() {
             const sb = getActiveView().statusBar;
-            const timeEl = document.getElementById('sb-time');
-            const batEl = document.getElementById('sb-battery');
-            sb.time = (timeEl?.value) || '09:41';
-            sb.battery = Math.max(1, Math.min(100, Number(batEl?.value) || 96));
+            sb.time = document.getElementById('sb-time').value || '09:41';
+            sb.battery = Math.max(1, Math.min(100, Number(document.getElementById('sb-battery').value) || 96));
             saveState();
             renderPhonePreview();
         }
 
         // --- DYNAMIC EDITOR ---
         function renderDynamicEditor() {
+            renderDynamicEditorBase();
+            const v = getActiveView();
+            if (v.type !== 'profile') return;
+            const g = !!v.profile.isGroup;
+            const tab = (on, val, label) => `<button type="button" onclick="getActiveView().profile.isGroup=${val};saveState();renderDynamicEditor();renderPhonePreview()" class="flex-1 py-2 rounded-xl text-xs font-bold ${on ? 'bg-indigo-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-500'}">${label}</button>`;
+            document.getElementById('dynamic-editor').insertAdjacentHTML('afterbegin', `<div class="flex gap-2">${tab(!g, false, 'Kontak')}${tab(g, true, 'Grup')}</div>`);
+        }
+        function groupImage(input) {
+            const file = input.files[0];
+            if (!file) return;
+            const r = new FileReader();
+            r.onload = () => { getActiveView().chat.groupPhoto = r.result; saveState(); renderDynamicEditor(); renderPhonePreview(); openCropModal(0, 'group'); };
+            r.readAsDataURL(file);
+        }
+        function toggleMember(id, on) {
+            const c = getActiveView().chat;
+            c.participants = (c.participants || []).filter(x => x !== id);
+            if (on) c.participants.push(id);
+            saveState(); renderPhonePreview();
+        }
+        function renderGroupEditor(box) {
+            const c = getActiveView().chat;
+            const cls = 'w-full mt-1 text-xs font-normal rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2';
+            const label = 'block text-[11px] font-semibold text-slate-500';
+            box.innerHTML = `<div class="space-y-2.5">
+                <label class="${label}">Nama grup<input value="${esc(c.groupName)}" oninput="getActiveView().chat.groupName=this.value;saveState();renderPhonePreview()" class="${cls}"></label>
+                <label class="${label}">Deskripsi<textarea rows="3" oninput="getActiveView().chat.groupDesc=this.value;saveState();renderPhonePreview()" class="${cls}">${esc(c.groupDesc || '')}</textarea></label>
+                <label class="${label}">Foto grup<input type="file" accept="image/*" onchange="groupImage(this)" class="${cls}"></label>
+                ${c.groupPhoto ? `<button type="button" onclick="openCropModal(0,'group')" class="mr-3 text-xs font-semibold text-indigo-600">Edit / crop foto</button>` : ''}
+                <div class="${label}">Anggota</div>
+                ${appState.characters.map(m => `<label class="flex items-center gap-2 text-xs"><input type="checkbox" ${(c.participants || []).includes(m.id) ? 'checked' : ''} onchange="toggleMember('${m.id}',this.checked)">${esc(m.name)}</label>`).join('')}</div>`;
+        }
+        function groupProfileHTML(dark, v) {
+            const c = v.chat, members = (c.participants || []).map(getChar);
+            const card = dark ? 'bg-[#161717]' : 'bg-white';
+            const action = (i, t) => `<div class="flex-1 rounded-xl border ${dark ? 'border-white/10' : 'border-slate-200'} py-2 flex flex-col items-center gap-1 text-[11px]"><i data-lucide="${i}" class="w-5 h-5"></i>${t}</div>`;
+            return `${renderStatusBarHTML(dark, v)}<div class="flex-1 overflow-y-auto space-y-2 ${dark ? 'bg-black text-white' : 'bg-slate-100 text-slate-900'}">
+                <div class="${card} px-4 pb-4 text-center">
+                    <div class="text-left py-2"><i data-lucide="chevron-left" class="w-5 h-5"></i></div>
+                    <div class="flex justify-center">${avatarHTML({ photo: c.groupPhoto, name: c.groupName, color: '#10b981', photo: c.groupPhoto }, 'w-24 h-24', 'text-3xl')}</div>
+                    <div class="text-lg font-bold mt-2">${esc(c.groupName)}</div>
+                    <div class="text-xs opacity-60">Grup · ${members.length} anggota</div>
+                    <div class="flex gap-2 mt-3">${action('phone', 'Audio')}${action('video', 'Video')}${action('search', 'Cari')}</div>
+                </div>
+                <div class="${card} px-4 py-3 text-[12.5px] whitespace-pre-wrap">${esc(c.groupDesc || 'Tambahkan deskripsi grup')}</div>
+                <div class="${card} px-4 py-2">${members.map((m, i) => `<div class="flex items-center gap-3 py-2">${avatarHTML(m, 'w-9 h-9', 'text-xs')}<div class="flex-1 min-w-0 text-[13px] font-semibold leading-snug">${esc(m.name)}</div>${i === 0 ? '<span class="text-[10px] text-emerald-500">Admin</span>' : ''}</div>`).join('')}</div>
+                <div class="${card} px-4 py-3 text-[13px] text-rose-500">Keluar dari grup</div>
+            </div>`;
+        }
+
+        let msgEditId = null;
+        function toggleMsgEdit(id) { msgEditId = msgEditId === id ? null : id; renderDynamicEditor(); }
+        function setMsg(id, key, val) {
+            const m = getActiveView().chat.messages.find(x => x.id === id);
+            if (!m) return;
+            m[key] = val;
+            saveState(); renderDynamicEditor(); renderPhonePreview();
+        }
+        function msgEditHTML(c, m) {
+            if (msgEditId !== m.id) return '';
+            const cls = 'w-full text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-1.5';
+            const set = key => `onchange="setMsg('${m.id}','${key}',this.value)"`;
+            return `<div class="space-y-1.5 p-2">
+                <textarea rows="2" ${set('text')} class="${cls}">${esc(m.text)}</textarea>
+                <div class="flex gap-1.5"><input type="date" value="${esc(m.date)}" ${set('date')} class="${cls}"><input value="${esc(m.time)}" ${set('time')} class="${cls}"></div>
+                <select ${set('replyTo')} class="${cls}"><option value="">Tidak membalas pesan</option>${c.messages.filter(x => x.id !== m.id).map(x => `<option value="${x.id}" ${m.replyTo === x.id ? 'selected' : ''}>Balas: ${esc(String(x.text || '').slice(0, 30))}</option>`).join('')}</select>
+                <select ${set('reaction')} class="${cls}">${['', '❤️', '😂', '😮', '😢', '🙏', '👍', '🔥'].map(e => `<option value="${e}" ${(m.reaction || '') === e ? 'selected' : ''}>${e || 'Tanpa reaksi'}</option>`).join('')}</select>
+            </div>`;
+        }
+        function decorateMsg(html, m, c) {
+            const q = c.messages.find(x => x.id === m.replyTo);
+            if (!q && !m.reaction) return html;
+            const box = document.createElement('div');
+            box.innerHTML = html;
+            const row = box.firstElementChild;
+            const bub = row && (row.querySelector('.bub') || row.firstElementChild);
+            if (!bub) return html;
+            if (q) bub.insertAdjacentHTML('afterbegin', `<div class="mb-1 px-2 py-1 rounded-lg border-l-4 border-emerald-500 bg-black/10 text-[11px] leading-snug opacity-80 break-words">${esc(String(q.text || '').slice(0, 60))}</div>`);
+            if (m.reaction) bub.insertAdjacentHTML('beforeend', `<div class="mt-1 inline-block px-1.5 py-0.5 rounded-full bg-white border border-slate-200 text-[12px] leading-snug">${esc(m.reaction)}</div>`);
+            return box.innerHTML;
+        }
+
+        function renderDynamicEditorBase() {
             const v = getActiveView();
             const box = document.getElementById('dynamic-editor');
-            if (!box) return;
 
             if (v.type === 'chat') {
                 const c = v.chat;
+                sortChat(c);
                 const isGroup = c.mode === 'group';
                 const partner = getChar(c.partnerId);
                 if (!Array.isArray(c.participants) || !c.participants.length) c.participants = ['c1', c.partnerId];
@@ -1157,6 +1252,8 @@
                             </div>
                         ` : `
                             <input type="text" value="${esc(c.groupName)}" oninput="getActiveView().chat.groupName=this.value;saveState();renderPhonePreview();" placeholder="Nama Grup" class="w-full text-xs rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2">
+                            <label class="block text-[11px] font-semibold text-slate-500">Foto profil grup<input type="file" accept="image/*" onchange="groupImage(this)" class="block w-full mt-1 text-xs"></label>
+                            ${c.groupPhoto ? `<button type="button" onclick="openCropModal(0,'group')" class="mr-3 text-xs font-semibold text-indigo-600">Edit / crop foto</button><button type="button" onclick="getActiveView().chat.groupPhoto=null;saveState();renderDynamicEditor();renderPhonePreview()" class="text-xs font-semibold text-rose-500">Hapus foto grup</button>` : ''}
                             <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-2">
                                 <div class="flex items-center justify-between">
                                     <span class="text-[10px] font-bold uppercase text-slate-400">Anggota Grup (${groupMemberChars.length})</span>
@@ -1381,12 +1478,17 @@
                                 const label = m.type === 'out' ? 'ME' : (isGroup ? getChar(m.senderId).name.split(' ')[0].toUpperCase() : partner.name.split(' ')[0].toUpperCase());
                                 return `<div class="flex items-center justify-between gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 text-xs">
                                     <div class="min-w-0 flex-1 truncate"><span class="font-bold text-indigo-600 mr-1">${esc(label)}</span>${esc(m.text)}</div>
+                                    <button onclick="toggleMsgEdit('${m.id}')" title="Edit" class="text-slate-400 hover:text-indigo-600 shrink-0"><i data-lucide="pencil" class="w-3.5 h-3.5"></i></button>
                                     <button onclick="deleteChatMsg('${m.id}')" class="text-slate-400 hover:text-rose-500 shrink-0"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i></button>
-                                </div>`;
+                                </div>${msgEditHTML(c, m)}`;
                             }).join('')}
                         </div>
                     </div>
                 `;
+            } else if (v.type === 'profile' && v.profile.isGroup) {
+                renderGroupEditor(box);
+            } else if (v.type === 'profile' && v.platform === 'x') {
+                renderXProfileEditor(box);
             } else if (v.type === 'profile') {
                 const p = v.profile;
                 box.innerHTML = `
@@ -1454,6 +1556,7 @@
                                         Add post image
                                         <input type="file" accept="image/*" onchange="handlePostImage(event)" class="hidden">
                                     </label>
+                                    ${po.image ? `<button type="button" onclick="openCropModal(0,'post')" class="px-3 py-2 rounded-xl bg-indigo-50 text-indigo-600 text-[11px] font-semibold">Edit / crop</button>` : ''}
                                     ${po.image ? `<button type="button" onclick="getActiveView().post.image=null;saveState();renderDynamicEditor();renderPhonePreview();" class="px-3 py-2 rounded-xl bg-rose-50 text-rose-600 text-[11px] font-semibold">Hapus</button>` : ''}
                                 </div>
                                 <div class="grid grid-cols-3 gap-1.5 pt-1">
@@ -1590,40 +1693,39 @@
             }
             lucide.createIcons();
         }
-        function getResponsivePreviewScale() {
-            const scrollArea = document.getElementById('preview-scroll-area');
-            const screen = document.getElementById('phone-screen');
-            if (!scrollArea || !screen) return previewSettings.zoom / 100;
 
-            const isDesktop = window.innerWidth >= 768;
-            const padX = isDesktop ? 48 : 24;
-            const padY = isDesktop ? 96 : 112;
-            const availW = Math.max(220, scrollArea.clientWidth - padX);
-            const availH = Math.max(260, scrollArea.clientHeight - padY);
-
-            const rectW = screen.offsetWidth || 360;
-            const rectH = screen.offsetHeight || 740;
-
-            const userScale = (previewSettings.zoom || 90) / 100;
-            const fitScale = Math.min(availW / rectW, availH / rectH, 1);
-
-            // Pada desktop tetap menghormati zoom user tapi mencegah terpotong di layar pendek;
-            // pada mobile otomatis menyesuaikan lebar/tinggi layar agar nyaman tanpa geser paksa.
-            if (!isDesktop) {
-                return Math.max(0.45, Math.min(userScale, fitScale));
-            }
-            return Math.max(0.45, Math.min(userScale, Math.max(fitScale, userScale * 0.85)));
+        // --- CHAT ACTIONS ---
+        function setChatMode(mode) { getActiveView().chat.mode = mode; saveState(); renderDynamicEditor(); renderPhonePreview(); }
+        function quickAddPartner() {
+            const name = prompt('Nama karakter lawan bicara baru:');
+            if (!name || !name.trim()) return;
+            const c = { id: 'c_' + Date.now(), name: name.trim(), handle: '@' + name.trim().toLowerCase().replace(/\s+/g, ''), color: '#6366f1', photo: null, platform: getActiveView().platform };
+            appState.characters.push(c);
+            getActiveView().chat.partnerId = c.id;
+            saveState(); renderDynamicEditor(); renderPhonePreview();
+        }
+        function quickAddGroupMember() {
+            const name = prompt('Nama anggota grup baru:');
+            if (!name || !name.trim()) return;
+            const c = { id: 'c_' + Date.now(), name: name.trim(), handle: '@' + name.trim().toLowerCase().replace(/\s+/g, ''), color: '#10b981', photo: null, platform: getActiveView().platform };
+            appState.characters.push(c);
+            getActiveView().chat.participants.push(c.id);
+            saveState(); renderDynamicEditor(); renderPhonePreview();
+        }
+        function removeGroupMember(id) {
+            const c = getActiveView().chat;
+            if (c.participants.length <= 1) return;
+            c.participants = c.participants.filter(x => x !== id);
+            saveState(); renderDynamicEditor(); renderPhonePreview();
         }
 
-        function applyZoom() {
-            const wrap = document.getElementById('phone-scale-wrap');
-            if (!wrap) return;
-            const scale = getResponsivePreviewScale();
-            wrap.style.transform = `scale(${scale})`;
-            const screen = document.getElementById('phone-screen');
-            if (screen) {
-                const h = screen.offsetHeight || 740;
-                wrap.style.marginBottom = scale < 1 ? `-${Math.round(h * (1 - scale) * 0.35)}px` : '0px';
+        // --- COMPOSER HELPERS ---
+        function setMsgKind(k) { msgComposer.kind = k; renderDynamicEditor(); }
+        function toggleMsgMore() { msgComposer.moreOpen = !msgComposer.moreOpen; renderDynamicEditor(); }
+        function handleMsgKeydown(e) {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                addChatMessage();
             }
         }
         function addPhotoFromURL() {
@@ -1677,12 +1779,12 @@
         let cropState = { idx: -1, target: 'photo', img: null, ratio: 'free', zoom: 1, rotation: 0, panX: 0, panY: 0, dragging: false, startX: 0, startY: 0, startPanX: 0, startPanY: 0, baseScale: 1 };
 
         function openCropModal(idx, target = 'photo') {
-            const src = target === 'wallpaper' ? getActiveView().chat.wallpaper : msgComposer.photos[idx];
+            const src = target === 'post' ? getActiveView().post.image : target === 'group' ? getActiveView().chat.groupPhoto : target === 'wallpaper' ? getActiveView().chat.wallpaper : msgComposer.photos[idx];
             if (!src) return;
             const img = new Image();
             img.crossOrigin = 'anonymous';
             img.onload = () => {
-                cropState = { idx, target, img, ratio: 'free', zoom: 1, rotation: 0, panX: 0, panY: 0, dragging: false, startX: 0, startY: 0, startPanX: 0, startPanY: 0, baseScale: 1 };
+                cropState = { idx, target, img, ratio: target === 'group' ? '1:1' : 'free', zoom: 1, rotation: 0, panX: 0, panY: 0, dragging: false, startX: 0, startY: 0, startPanX: 0, startPanY: 0, baseScale: 1 };
                 document.getElementById('crop-zoom-slider').value = 100;
                 const m = document.getElementById('crop-modal');
                 m.classList.remove('hidden'); m.classList.add('flex');
@@ -1842,6 +1944,19 @@
             ctx.drawImage(srcCanvas, sx, sy, sw, sh, 0, 0, out.width, out.height);
             const croppedData = out.toDataURL('image/jpeg', 0.92);
 
+            if (cropState.target === 'post') {
+                getActiveView().post.image = croppedData;
+                saveState(); closeCropModal(); renderDynamicEditor(); renderPhonePreview();
+                showToast('Gambar post disimpan!');
+                return;
+            }
+            if (cropState.target === 'group') {
+                getActiveView().chat.groupPhoto = croppedData;
+                saveState(); closeCropModal(); renderDynamicEditor(); renderPhonePreview();
+                showToast('Foto grup disimpan!');
+                return;
+            }
+
             if (cropState.target === 'wallpaper') {
                 getActiveView().chat.wallpaper = croppedData;
                 saveState();
@@ -1961,6 +2076,68 @@
             r.readAsDataURL(f);
             e.target.value = '';
         }
+        const xpOpen = { profile: true, posts: true };
+        let xpEdit = -1;
+        function xpData() {
+            const p = getActiveView().profile;
+            p.xPosts = Array.isArray(p.xPosts) ? p.xPosts : [
+                { text: 'Cerita kecil hari ini.', time: '2h', pinned: true },
+                { text: 'Pelan-pelan juga tetap maju.', time: '5h' }
+            ];
+            return p;
+        }
+        function xpSet(key, val) { xpData()[key] = val; saveState(); renderPhonePreview(); }
+        function xpRedraw() { saveState(); renderDynamicEditor(); renderPhonePreview(); }
+        function xpMove(i, d) { const a = xpData().xPosts; if (!a[i + d]) return; [a[i], a[i + d]] = [a[i + d], a[i]]; xpEdit = -1; xpRedraw(); }
+        function xpImage(input) {
+            const file = input.files[0];
+            if (!file) return;
+            const r = new FileReader();
+            r.onload = () => { xpData().header = r.result; xpRedraw(); };
+            r.readAsDataURL(file);
+        }
+        function xpWhen(daysAgo, now) {
+            const d = new Date(); d.setDate(d.getDate() - daysAgo);
+            xpData().date = d.toLocaleDateString('en-CA');
+            if (now) { getActiveView().statusBar.time = d.toTimeString().slice(0, 5); syncStatusBarInputs(); }
+            xpRedraw();
+        }
+        function renderXProfileEditor(box) {
+            const p = xpData(), sb = getActiveView().statusBar;
+            const cls = 'w-full mt-1 text-xs font-normal rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2';
+            const field = (label, key, val, type = 'text') => `<label class="block text-[11px] font-semibold text-slate-500">${label}<input type="${type}" value="${esc(val)}" oninput="xpSet('${key}',this.value)" class="${cls}"></label>`;
+            const sec = (id, title, info, body) => `<details ${xpOpen[id] ? 'open' : ''} ontoggle="xpOpen.${id}=this.open" class="rounded-2xl border border-slate-200 dark:border-slate-700">
+                <summary class="px-3 py-3 cursor-pointer text-xs font-bold">${title} <span class="float-right font-normal text-slate-400">${esc(info)}</span></summary>
+                <div class="px-3 pb-3 space-y-2.5">${body}</div></details>`;
+            const opts = (list, cur) => list.map(([v, l]) => `<option value="${v}" ${v === cur ? 'selected' : ''}>${l}</option>`).join('');
+            const btn = (icon, fn) => `<button type="button" onclick="${fn}" class="p-1.5"><i data-lucide="${icon}" class="w-4 h-4"></i></button>`;
+            const posts = p.xPosts.map((t, i) => `<div class="rounded-xl bg-slate-50 dark:bg-slate-800 p-2">
+                <div class="flex items-center"><div class="flex-1 min-w-0"><div class="text-xs truncate">${esc(t.text)}</div><div class="text-[10px] text-slate-400">${t.pinned ? '📌 ' : ''}${esc(t.time)}</div></div>
+                ${btn('pencil', `xpEdit=xpEdit===${i}?-1:${i};renderDynamicEditor()`)}${btn('arrow-up', `xpMove(${i},-1)`)}${btn('arrow-down', `xpMove(${i},1)`)}${btn('trash-2', `xpData().xPosts.splice(${i},1);xpEdit=-1;xpRedraw()`)}</div>
+                ${xpEdit === i ? `<textarea rows="3" class="${cls}" oninput="xpData().xPosts[${i}].text=this.value;saveState();renderPhonePreview()">${esc(t.text)}</textarea>
+                <input value="${esc(t.time)}" class="${cls}" oninput="xpData().xPosts[${i}].time=this.value;saveState();renderPhonePreview()">
+                <label class="text-xs flex gap-2 mt-1"><input type="checkbox" ${t.pinned ? 'checked' : ''} onchange="xpData().xPosts[${i}].pinned=this.checked;xpRedraw()"> Pin postingan</label>` : ''}</div>`).join('');
+            box.innerHTML = `<div class="space-y-2.5">` +
+                sec('profile', 'Profile', '@' + (p.username || ''),
+                    `<select onchange="applyProfileChar(this.value)" class="${cls}">${appState.characters.map(c => `<option value="${c.id}" ${c.id === p.charId ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select>` +
+                    field('Nama', 'name', p.name) + field('Username (tanpa @)', 'username', p.username || '') +
+                    `<label class="block text-[11px] font-semibold text-slate-500">Badge Type<select onchange="xpSet('badge',this.value)" class="${cls}">${opts([['blue', 'Blue (Personal)'], ['gold', 'Gold (Bisnis)'], ['gray', 'Abu-abu (Pemerintah)'], ['none', 'Tanpa badge']], p.badge || 'blue')}</select></label>
+                    <label class="block text-[11px] font-semibold text-slate-500">Bio (maks. 160)<textarea rows="3" maxlength="160" oninput="xpSet('bio',this.value)" class="${cls}">${esc(p.bio ?? p.about)}</textarea></label>
+                    <label class="block text-[11px] font-semibold text-slate-500">Header Image<input type="file" accept="image/*" onchange="xpImage(this)" class="${cls}"></label>
+                    ${p.header ? `<button type="button" onclick="xpData().header=null;xpRedraw()" class="text-xs text-rose-500">Hapus header</button>` : ''}`) +
+                sec('posts', 'Timeline posts', p.xPosts.length,
+                    `<label class="block text-[11px] font-semibold text-slate-500">Active Tab<select onchange="xpSet('tab',this.value)" class="${cls}">${opts(['Posts', 'Replies', 'Media', 'Likes'].map(x => [x, x]), p.tab || 'Posts')}</select></label>${posts}
+                    <button type="button" onclick="xpData().xPosts.push({text:'Postingan baru',time:'1m'});xpEdit=xpData().xPosts.length-1;xpRedraw()" class="w-full py-2.5 rounded-xl bg-indigo-600 text-white text-xs font-bold">+ Add post</button>`) +
+                sec('details', 'Profile details', p.location || '', field('Lokasi', 'location', p.location || '') + field('Website', 'website', p.website || '') + field('Bergabung', 'joined', p.joined || '')) +
+                sec('stats', 'Stats', (p.followers || '12,4K') + ' followers', field('Following', 'following', p.following || '342') + field('Followers', 'followers', p.followers || '12,4K')) +
+                sec('settings', 'Settings', sb.time,
+                    field('Date', 'date', p.date || '', 'date') +
+                    `<label class="block text-[11px] font-semibold text-slate-500">Start time<input type="time" value="${esc(sb.time)}" onchange="getActiveView().statusBar.time=this.value;syncStatusBarInputs();xpRedraw()" class="${cls}"></label>
+                    <div class="flex gap-2 text-xs font-semibold"><button type="button" onclick="xpWhen(0)">Today</button><button type="button" onclick="xpWhen(1)">Yesterday</button><button type="button" onclick="xpWhen(0,true)" class="text-indigo-600">Now</button></div>`) +
+                `</div>`;
+            lucide.createIcons();
+        }
+
         function applyProfileChar(id) {
             const ch = getChar(id);
             const p = getActiveView().profile;
@@ -2074,6 +2251,17 @@
             po.commentsList = (po.commentsList || []).filter(x => x.id !== id);
             saveState(); renderDynamicEditor(); renderPhonePreview();
         }
+        function handlePostImage(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const r = new FileReader();
+            r.onload = () => {
+                getActiveView().post.image = r.result;
+                saveState(); renderDynamicEditor(); renderPhonePreview();
+                openCropModal(0, 'post');
+            };
+            r.readAsDataURL(file);
+        }
         function handleStoryImage(e) {
             const f = e.target.files[0]; if (!f) return;
             const r = new FileReader();
@@ -2090,6 +2278,7 @@
         }
         function closeCharacterModal() {
             charModalPickMode = false;
+            fillCharForm(null);
             const m = document.getElementById('char-modal');
             m.classList.add('hidden'); m.classList.remove('flex');
         }
@@ -2099,22 +2288,47 @@
             r.onload = ev => { newCharPhoto = ev.target.result; showToast('Foto siap disimpan'); };
             r.readAsDataURL(f);
         }
+        let editingCharId = null;
+        function fillCharForm(c) {
+            editingCharId = c ? c.id : null;
+            newCharPhoto = null;
+            document.getElementById('nc-name').value = c ? c.name : '';
+            document.getElementById('nc-handle').value = c ? c.handle : '';
+            document.getElementById('nc-platform').value = c ? c.platform : 'all';
+            document.getElementById('nc-color').value = c ? c.color : '#6366f1';
+            document.getElementById('nc-save').textContent = c ? 'Simpan Perubahan' : '+ Simpan Karakter';
+            document.getElementById('nc-cancel').classList.toggle('hidden', !c);
+        }
+        function editChar(id) {
+            fillCharForm(getChar(id));
+            document.getElementById('nc-name').scrollIntoView({ block: 'center' });
+            document.getElementById('nc-name').focus();
+        }
         function addCharFromModal() {
             const name = document.getElementById('nc-name').value.trim();
             if (!name) return;
             let handle = document.getElementById('nc-handle').value.trim() || '@' + name.toLowerCase().replace(/\s+/g, '');
             if (!handle.startsWith('@')) handle = '@' + handle;
-            appState.characters.push({
-                id: 'c_' + Date.now(), name, handle,
+            const data = {
+                name, handle,
                 platform: document.getElementById('nc-platform').value,
-                color: document.getElementById('nc-color').value,
-                photo: newCharPhoto
-            });
-            document.getElementById('nc-name').value = '';
-            document.getElementById('nc-handle').value = '';
-            newCharPhoto = null;
-            saveState(); renderCharModal(); renderDynamicEditor();
-            showToast(`Karakter "${name}" ditambahkan!`);
+                color: document.getElementById('nc-color').value
+            };
+            if (newCharPhoto) data.photo = newCharPhoto;
+            const old = appState.characters.find(c => c.id === editingCharId);
+            if (old) {
+                Object.assign(old, data);
+                // perbarui nama di profil & post yang memakai karakter ini
+                appState.views.forEach(v => {
+                    if (v.profile && v.profile.charId === old.id) { v.profile.name = name; v.profile.username = handle.slice(1); }
+                    if (v.post && v.post.charId === old.id) { v.post.name = name; v.post.handle = handle; }
+                });
+            } else {
+                appState.characters.push({ id: 'c_' + Date.now(), photo: null, ...data });
+            }
+            fillCharForm(null);
+            saveState(); renderCharModal(); renderDynamicEditor(); renderPhonePreview();
+            showToast(old ? 'Perubahan disimpan!' : `Karakter "${name}" ditambahkan!`);
         }
         function deleteChar(id) {
             if (appState.characters.length <= 1) return;
@@ -2145,6 +2359,7 @@
                             ? `<span class="px-2 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 text-[10px] font-bold">Ada di Grup</span>`
                             : `<button onclick="pickCharForGroup('${c.id}')" class="px-2.5 py-1 rounded-lg bg-indigo-600 text-white text-[10px] font-bold">+ Tambah</button>`)
                         : ''}
+                        <button onclick="editChar('${c.id}')" title="Edit" class="p-1.5 text-slate-400 hover:text-indigo-600"><i data-lucide="pencil" class="w-4 h-4"></i></button>
                         <button onclick="deleteChar('${c.id}')" class="p-1.5 text-slate-400 hover:text-rose-500"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
                     </div>
                 </div>`;
@@ -2183,6 +2398,20 @@
             </div>`;
         }
 
+        function sortChat(c) {
+            let prev = '';
+            const keys = new Map(c.messages.map(m => {
+                if (!m.date) m.date = c.dateISO || new Date().toLocaleDateString('en-CA');
+                const t = String(m.time || '').match(/(\d{1,2})[:.](\d{2})/);
+                prev = t ? `${m.date} ${t[1].padStart(2, '0')}:${t[2]}` : (prev.startsWith(m.date) ? prev : m.date);
+                return [m, prev];
+            }));
+            c.messages.sort((a, b) => keys.get(a).localeCompare(keys.get(b)));
+        }
+        function dayLabel(iso) {
+            const day = n => { const d = new Date(); d.setDate(d.getDate() - n); return d.toLocaleDateString('en-CA'); };
+            return iso === day(0) ? 'Hari ini' : iso === day(1) ? 'Kemarin' : formatDateID(iso);
+        }
         function renderPhonePreview() {
             const v = getActiveView();
             const dark = previewSettings.darkMode;
@@ -2192,23 +2421,20 @@
             let inner = '';
 
             // Apply live sizing
-            const isMobile = window.innerWidth < 640;
             if (isStandaloneXPost) {
-                screen.style.width = isMobile ? Math.min(window.innerWidth - 28, 360) + 'px' : '460px';
+                screen.style.width = '460px';
                 screen.style.height = 'auto';
                 frame.className = 'bg-transparent p-0 rounded-none shadow-none border-0 transition-all';
                 screen.className = 'bg-transparent rounded-none overflow-visible flex flex-col relative';
             } else if (previewSettings.output === 'social') {
                 const s = SOCIAL_SIZES[previewSettings.socialRatio];
-                const maxW = isMobile ? Math.min(window.innerWidth - 28, s.pw) : s.pw;
-                const ratioScale = maxW / s.pw;
-                screen.style.width = maxW + 'px';
-                screen.style.height = Math.round(s.ph * ratioScale) + 'px';
+                screen.style.width = s.pw + 'px';
+                screen.style.height = s.ph + 'px';
                 frame.className = 'bg-transparent p-0 rounded-none shadow-2xl border-0 transition-all';
                 screen.className = `${dark ? 'bg-[#0b141a]' : 'bg-white'} rounded-none overflow-hidden flex flex-col relative`;
             } else {
-                screen.style.width = isMobile ? '320px' : '360px';
-                screen.style.height = isMobile ? '650px' : '740px';
+                screen.style.width = '360px';
+                screen.style.height = '740px';
                 frame.className = 'bg-slate-900 p-[11px] rounded-[46px] shadow-2xl border border-slate-700/60 transition-all';
                 screen.className = `${dark ? 'bg-[#0b141a]' : 'bg-white'} rounded-[36px] overflow-hidden flex flex-col relative`;
             }
@@ -2217,16 +2443,17 @@
                 const c = v.chat;
                 const isGroup = c.mode === 'group';
                 const partner = getChar(c.partnerId);
+                screen.classList.add('app-' + v.platform);
                 const isXChat = v.platform === 'x';
                 const headBg = dark ? (isXChat ? 'bg-black text-white border-b border-zinc-800' : 'bg-[#161717] text-white border-b border-white/10') : (isXChat ? 'bg-white text-[#0f1419] border-b border-slate-100' : 'bg-white text-slate-900 border-b border-slate-200/80');
                 const doodleCls = isXChat ? (dark ? 'bg-black' : 'bg-white') : (c.wallpaper ? '' : (dark ? 'wa-doodle-dark' : 'wa-doodle-light'));
                 const bgStyle = isXChat ? '' : (c.wallpaper ? `background-image:url('${c.wallpaper}');background-size:cover;background-position:center;` : `background-color:${c.wallpaperColor || (dark ? '#0b141a' : '#efeae2')};`);
 
-                const headerHTML = previewSettings.messagesOnly ? '' : (isXChat ? `
-                    <div class="px-3 py-2.5 flex items-center justify-between shrink-0 ${headBg}">
+                let headerHTML = previewSettings.messagesOnly ? '' : (isXChat ? `
+                    <div class="ch-head px-3 py-2.5 flex items-center justify-between shrink-0 ${headBg}">
                         <div class="flex items-center gap-2.5 min-w-0">
                             <i data-lucide="arrow-left" class="w-5 h-5 shrink-0"></i>
-                            ${avatarHTML(isGroup ? { name: c.groupName, color: '#1d9bf0' } : partner, 'w-8 h-8', 'text-xs')}
+                            ${avatarHTML(isGroup ? { photo: c.groupPhoto, name: c.groupName, color: '#1d9bf0' } : partner, 'w-8 h-8', 'text-xs')}
                             <div class="min-w-0">
                                 <div class="text-[13px] font-bold leading-tight truncate">${esc(isGroup ? c.groupName : partner.name)}</div>
                                 <div class="flex items-center gap-1 text-[10.5px] opacity-60 leading-tight truncate">
@@ -2240,10 +2467,10 @@
                             <i data-lucide="video" class="w-[18px] h-[18px]"></i>
                         </div>
                     </div>` : `
-                    <div class="px-3 py-2.5 flex items-center justify-between shrink-0 ${headBg}">
+                    <div class="ch-head px-3 py-2.5 flex items-center justify-between shrink-0 ${headBg}">
                         <div class="flex items-center gap-2 min-w-0">
                             <i data-lucide="chevron-left" class="w-5 h-5 shrink-0"></i>
-                            ${avatarHTML(isGroup ? { name: c.groupName, color: '#10b981' } : partner, 'w-8 h-8', 'text-xs')}
+                            ${avatarHTML(isGroup ? { photo: c.groupPhoto, name: c.groupName, color: '#10b981' } : partner, 'w-8 h-8', 'text-xs')}
                             <div class="min-w-0">
                                 <div class="text-[13px] font-bold leading-tight truncate">${esc(isGroup ? c.groupName : partner.name)}</div>
                                 <div class="text-[10px] opacity-60 leading-tight truncate">${esc(isGroup ? c.participants.map(id => getChar(id).name.split(' ')[0]).join(', ') : c.status)}</div>
@@ -2264,7 +2491,12 @@
                         <button type="button" class="mt-3 px-4 py-1.5 rounded-full text-[11.5px] font-bold ${dark ? 'bg-white text-black' : 'bg-[#0f1419] text-white'}">View Profile</button>
                     </div>` : '';
 
-                const msgsHTML = c.messages.map(m => {
+                sortChat(c);
+                let lastDay = '';
+                let msgsHTML = c.messages.map(m => {
+                    const sep = previewSettings.showDate && m.date !== lastDay ? `<div class="date-sep flex justify-center my-2"><span class="px-3 py-1 rounded-lg text-[10px] font-semibold ${dark ? 'bg-[#1f2c34] text-slate-300' : 'bg-white/90 text-slate-600'}">${esc(dayLabel(m.date))}</span></div>` : '';
+                    lastDay = m.date;
+                    return sep + decorateMsg((() => {
                     if (m.kind === 'system') {
                         return `<div class="flex justify-center my-1"><span class="px-3 py-1 rounded-lg text-[10px] font-semibold shadow-sm ${dark ? 'bg-[#1f2c34] text-slate-300' : 'bg-white/90 text-slate-600'}">${esc(m.text)}</span></div>`;
                     }
@@ -2284,7 +2516,8 @@
                             ? 'bg-indigo-600 text-white rounded-2xl'
                             : (dark ? 'bg-zinc-800 text-white rounded-2xl' : 'bg-slate-200 text-slate-900 rounded-2xl');
                     }
-                    const timeCol = out ? (isXChat || v.platform !== 'whatsapp' ? 'text-white/75' : (dark ? 'text-emerald-200/70' : 'text-slate-500')) : 'text-slate-400';
+                    bCls += out ? ' bub bub-out' : ' bub bub-in';
+                    const timeCol = 'tm ' + (out ? (isXChat || v.platform !== 'whatsapp' ? 'text-white/75' : (dark ? 'text-emerald-200/70' : 'text-slate-500')) : 'text-slate-400');
 
                     if (m.kind === 'photo' && Array.isArray(m.photos) && m.photos.length) {
                         const gridCls = m.photos.length === 1 ? 'grid-cols-1' : 'grid-cols-2';
@@ -2298,7 +2531,7 @@
                                     ${m.viewOnce ? `<div class="absolute inset-0 bg-black/40 text-white text-[10.5px] font-bold flex items-center justify-center gap-1"><i data-lucide="eye" class="w-3.5 h-3.5"></i> View once</div>` : ''}
                                 </div>
                                 ${m.text ? `<div class="text-[12.5px] leading-snug px-1.5 pt-1.5 whitespace-pre-wrap break-words">${esc(m.text)}</div>` : ''}
-                                ${previewSettings.showTimes ? `<div class="flex items-center justify-end gap-1 px-1 pt-0.5 text-[9.5px] ${timeCol}"><span>${esc(m.time)}</span>${out && !isXChat ? '<span class="text-[#53bdeb] font-bold">✓✓</span>' : ''}</div>` : ''}
+                                ${previewSettings.showTimes ? `<div class="flex items-center justify-end gap-1 px-1 pt-0.5 text-[9.5px] ${timeCol}"><span>${esc(m.time)}</span>${out && v.platform === 'whatsapp' ? '<span class="text-[#53bdeb] font-bold">✓✓</span>' : ''}</div>` : ''}
                             </div>
                         </div>`;
                     }
@@ -2308,7 +2541,7 @@
                             <div class="flex flex-col ${out ? 'items-end' : 'items-start'}">
                                 ${isGroup && !out ? `<div class="text-[10px] font-bold mb-0.5 px-1" style="color:${sender.color}">${esc(sender.name)}</div>` : ''}
                                 ${m.stickerImg ? `<img src="${m.stickerImg}" class="w-28 h-28 object-contain drop-shadow-md">` : `<div class="text-6xl leading-none drop-shadow-sm">${m.stickerEmoji || m.text}</div>`}
-                                ${previewSettings.showTimes ? `<div class="mt-0.5 px-1.5 py-0.5 rounded-full bg-black/30 text-white text-[9px]">${esc(m.time)}${out ? ' ✓✓' : ''}</div>` : ''}
+                                ${previewSettings.showTimes ? `<div class="mt-0.5 px-1.5 py-0.5 rounded-full bg-black/30 text-white text-[9px]">${esc(m.time)}${out && v.platform === 'whatsapp' ? ' ✓✓' : ''}</div>` : ''}
                             </div>
                         </div>`;
                     }
@@ -2330,7 +2563,7 @@
                                         <div class="text-[10.5px] opacity-75 leading-snug ${isRed ? 'text-rose-500 opacity-100 font-medium' : ''}">${esc(sub)}</div>
                                     </div>
                                 </div>
-                                ${previewSettings.showTimes ? `<div class="flex items-center justify-end gap-1 mt-1 text-[9.5px] ${timeCol}"><span>${esc(m.time)}</span>${out ? '<span class="text-[#53bdeb] font-bold">✓✓</span>' : ''}</div>` : ''}
+                                ${previewSettings.showTimes ? `<div class="flex items-center justify-end gap-1 mt-1 text-[9.5px] ${timeCol}"><span>${esc(m.time)}</span>${out && v.platform === 'whatsapp' ? '<span class="text-[#53bdeb] font-bold">✓✓</span>' : ''}</div>` : ''}
                             </div>
                         </div>`;
                     }
@@ -2345,12 +2578,13 @@
                         <div class="max-w-[82%] px-3 py-1.5 rounded-xl shadow-sm ${bCls}">
                             ${isGroup && !out ? `<div class="text-[10px] font-bold mb-0.5" style="color:${sender.color}">${esc(sender.name)}</div>` : ''}
                             <div class="text-[13px] leading-snug whitespace-pre-wrap break-words">${bodyText}</div>
-                            ${previewSettings.showTimes ? `<div class="flex items-center justify-end gap-1 mt-0.5 text-[9.5px] ${timeCol}"><span>${esc(m.time)}</span>${out && !isXChat ? '<span class="text-[#53bdeb] font-bold">✓✓</span>' : ''}</div>` : ''}
+                            ${previewSettings.showTimes ? `<div class="flex items-center justify-end gap-1 mt-0.5 text-[9.5px] ${timeCol}"><span>${esc(m.time)}</span>${out && v.platform === 'whatsapp' ? '<span class="text-[#53bdeb] font-bold">✓✓</span>' : ''}</div>` : ''}
                         </div>
                     </div>`;
+                })(), m, c);
                 }).join('');
 
-                const footerHTML = previewSettings.messagesOnly ? '' : (isXChat ? `
+                let footerHTML = previewSettings.messagesOnly ? '' : (isXChat ? `
                     <div class="px-3 py-2.5 flex items-center gap-2 shrink-0 ${dark ? 'bg-black text-white' : 'bg-white text-[#0f1419]'}">
                         <div class="w-8 h-8 rounded-full flex items-center justify-center shrink-0 ${dark ? 'bg-zinc-900 text-zinc-200' : 'bg-[#eff3f4] text-[#0f1419]'}">
                             <i data-lucide="plus" class="w-4 h-4"></i>
@@ -2360,50 +2594,83 @@
                             <i data-lucide="mic" class="w-4 h-4 opacity-80"></i>
                         </div>
                     </div>` : `
-                    <div class="px-2.5 py-2 flex items-center gap-2 shrink-0 ${dark ? 'bg-[#161717] text-slate-300 border-t border-white/10' : 'bg-[#f6f6f6] text-slate-700 border-t border-slate-200/80'}">
+                    <div class="ch-foot px-2.5 py-2 flex items-center gap-2 shrink-0 ${dark ? 'bg-[#161717] text-slate-300 border-t border-white/10' : 'bg-[#f6f6f6] text-slate-700 border-t border-slate-200/80'}">
                         <i data-lucide="plus" class="w-5 h-5 shrink-0"></i>
-                        <div class="flex-1 rounded-full px-3.5 py-1.5 text-xs ${dark ? 'bg-[#2a2f32] text-slate-400' : 'bg-white border border-slate-200 text-slate-400'}">Ketik pesan...</div>
+                        <div class="flex-1 rounded-full px-3.5 py-1.5 text-xs ${dark ? 'bg-[#2a2f32] text-slate-400' : 'bg-white border border-slate-200 text-slate-400'}">${{instagram:'Message...',tiktok:'Send a message...',facebook:'Aa',line:'Aa',discord:'Message',snapchat:'Send a chat'}[v.platform] || 'Ketik pesan...'}</div>
                         <i data-lucide="camera" class="w-5 h-5 shrink-0"></i>
                         <i data-lucide="mic" class="w-5 h-5 shrink-0"></i>
                     </div>`);
 
+                if (v.platform === 'instagram') {
+                    const who = isGroup ? { photo: c.groupPhoto, name: c.groupName, color: '#c13584' } : partner;
+                    const uname = String(who.handle || who.name).replace(/^@/, '');
+                    const tone = dark ? 'bg-black text-white' : 'bg-white text-black';
+                    const icon = (n, cls = 'w-6 h-6') => `<i data-lucide="${n}" class="${cls} shrink-0"></i>`;
+                    const rows = msgsHTML;
+                    if (!previewSettings.messagesOnly) {
+                        headerHTML = `<div class="px-3 py-2 flex items-center gap-3 shrink-0 ${tone}">${icon('chevron-left')}${avatarHTML(who, 'w-8 h-8', 'text-xs')}
+                            <div class="flex-1 min-w-0"><div class="text-[14px] font-bold leading-snug truncate">${esc(who.name)}</div><div class="text-[11px] opacity-60 leading-snug truncate">${esc(isGroup ? c.participants.length + ' members' : uname)}</div></div>
+                            ${icon('phone', 'w-5 h-5')}${icon('video')}</div>`;
+                        footerHTML = `<div class="px-3 py-2 shrink-0 ${tone}"><div class="flex items-center gap-3 rounded-full p-1 pr-3 ${dark ? 'bg-[#262626]' : 'bg-[#efefef]'}">
+                            <div class="w-8 h-8 rounded-full bg-[#4f5bd5] text-white flex items-center justify-center shrink-0">${icon('camera', 'w-4 h-4')}</div>
+                            <span class="flex-1 text-[13px] opacity-50">Message...</span>${icon('mic', 'w-5 h-5')}${icon('image', 'w-5 h-5')}${icon('sticker', 'w-5 h-5')}${icon('circle-plus', 'w-5 h-5')}</div></div>`;
+                    }
+                    const list = c.messages;
+                    const box = document.createElement('div');
+                    box.innerHTML = rows;
+                    [...box.children].filter(el => !el.classList.contains('date-sep')).forEach((row, i) => {
+                        const m = list[i];
+                        if (!m || m.kind === 'system' || m.type === 'out') return;
+                        const last = !list[i + 1] || list[i + 1].type === 'out' || list[i + 1].senderId !== m.senderId;
+                        row.classList.add('items-end', 'gap-2');
+                        row.insertAdjacentHTML('afterbegin', `<div class="w-7 shrink-0">${last ? avatarHTML(isGroup ? getChar(m.senderId) : partner, 'w-7 h-7', 'text-[10px]') : ''}</div>`);
+                    });
+                    msgsHTML = box.innerHTML + (list.length && list[list.length - 1].type === 'out' ? '<div class="text-right text-[10px] opacity-50">Seen</div>' : '');
+                    if (!previewSettings.messagesOnly && !isGroup) msgsHTML = `<div class="flex flex-col items-center gap-1 py-4">${avatarHTML(who, 'w-20 h-20', 'text-2xl')}<div class="text-[15px] font-bold mt-1">${esc(who.name)}</div><div class="text-[11px] opacity-60">${esc(uname)} · Instagram</div><div class="mt-1 px-3 py-1 rounded-lg text-[11px] font-bold ${dark ? 'bg-[#262626]' : 'bg-[#efefef]'}">View profile</div></div>` + msgsHTML;
+                }
                 inner = `${renderStatusBarHTML(dark, v)}${headerHTML}
-                    <div class="flex-1 p-3.5 space-y-2 overflow-y-auto ${doodleCls}" style="${bgStyle}">
+                    <div class="ch-body flex-1 p-3.5 space-y-2 overflow-y-auto ${v.platform === 'whatsapp' ? doodleCls : ''}" style="${v.platform === 'whatsapp' || c.wallpaper ? bgStyle : ''}">
                         ${xProfileCardHTML}
-                        ${previewSettings.showDate && !isXChat ? `<div class="flex justify-center mb-2"><span class="px-3 py-1 rounded-lg text-[10px] font-semibold shadow-sm ${dark ? 'bg-[#1f2c34] text-slate-300' : 'bg-white/90 text-slate-600'}">${esc(formatDateID(c.dateISO))}</span></div>` : ''}
                         ${msgsHTML}
                     </div>
                     ${footerHTML}${renderKeyboardHTML(dark)}`;
+            } else if (v.type === 'profile' && v.profile.isGroup) {
+                inner = groupProfileHTML(dark, v);
             } else if (v.type === 'profile' && v.platform === 'x') {
-                const p = v.profile;
+                const p = xpData();
+                const tab = p.tab || 'Posts';
+                const badge = p.badge || 'blue';
                 const ch = getChar(p.charId);
                 inner = `${renderStatusBarHTML(dark, v)}
                     <div class="flex-1 overflow-y-auto ${dark ? 'bg-black text-white' : 'bg-white text-[#0f1419]'}">
-                        <div class="h-28 bg-gradient-to-r from-sky-500 via-blue-600 to-indigo-700 relative">
+                        <div class="h-28 bg-gradient-to-r from-sky-500 via-blue-600 to-indigo-700 relative shrink-0">
+                            ${p.header ? `<img src="${p.header}" class="absolute inset-0 w-full h-full object-cover">` : ''}
                             <div class="absolute top-3 left-3 w-7 h-7 rounded-full bg-black/50 text-white flex items-center justify-center"><i data-lucide="chevron-left" class="w-4 h-4"></i></div>
                         </div>
                         <div class="px-4 pb-3">
-                            <div class="flex items-end justify-between -mt-10 mb-2">
+                            <div class="relative z-10 flex items-end justify-between -mt-10 mb-2">
                                 <div class="rounded-full p-1 ${dark ? 'bg-black' : 'bg-white'}">${avatarHTML(ch, 'w-[72px] h-[72px]', 'text-2xl')}</div>
                                 <button class="px-4 py-1.5 rounded-full text-xs font-bold ${dark ? 'bg-white text-black' : 'bg-black text-white'}">Follow</button>
                             </div>
                             <div class="flex items-center gap-1">
                                 <span class="text-lg font-extrabold leading-tight">${esc(p.name)}</span>
-                                <svg class="w-4 h-4 text-[#1d9bf0]" viewBox="0 0 24 24" fill="currentColor"><path d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.818-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.437 2.25c-.415-.165-.866-.25-1.336-.25-2.11 0-3.818 1.79-3.818 4 0 .494.083.964.237 1.4-1.272.65-2.147 2.018-2.147 3.6 0 1.495.782 2.798 1.942 3.486-.02.17-.032.34-.032.514 0 2.21 1.708 4 3.818 4 .47 0 .92-.086 1.335-.25.62 1.334 1.926 2.25 3.437 2.25 1.512 0 2.818-.916 3.437-2.25.415.163.865.248 1.336.248 2.11 0 3.818-1.79 3.818-4 0-.174-.012-.344-.033-.513 1.158-.687 1.943-1.99 1.943-3.484zm-6.616-3.334l-4.334 6.5c-.145.217-.382.334-.625.334-.143 0-.288-.04-.416-.126l-.115-.094-2.415-2.415c-.293-.293-.293-.768 0-1.06s.768-.294 1.06 0l1.77 1.767 3.825-5.74c.23-.345.696-.436 1.04-.207.346.23.44.696.21 1.04z"/></svg>
+                                ${badge !== 'none' ? `<svg class="w-4 h-4 " style="color:${{blue:'#1d9bf0',gold:'#e2b719',gray:'#829aab'}[badge]}" viewBox="0 0 24 24" fill="currentColor"><path d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.818-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.437 2.25c-.415-.165-.866-.25-1.336-.25-2.11 0-3.818 1.79-3.818 4 0 .494.083.964.237 1.4-1.272.65-2.147 2.018-2.147 3.6 0 1.495.782 2.798 1.942 3.486-.02.17-.032.34-.032.514 0 2.21 1.708 4 3.818 4 .47 0 .92-.086 1.335-.25.62 1.334 1.926 2.25 3.437 2.25 1.512 0 2.818-.916 3.437-2.25.415.163.865.248 1.336.248 2.11 0 3.818-1.79 3.818-4 0-.174-.012-.344-.033-.513 1.158-.687 1.943-1.99 1.943-3.484zm-6.616-3.334l-4.334 6.5c-.145.217-.382.334-.625.334-.143 0-.288-.04-.416-.126l-.115-.094-2.415-2.415c-.293-.293-.293-.768 0-1.06s.768-.294 1.06 0l1.77 1.767 3.825-5.74c.23-.345.696-.436 1.04-.207.346.23.44.696.21 1.04z"/></svg>` : ''}
                             </div>
                             <div class="text-xs text-slate-500">@${esc(p.username || 'username')}</div>
-                            <p class="text-[12.5px] mt-2 leading-snug whitespace-pre-wrap">${esc(p.bio || p.about)}</p>
+                            <p class="text-[12.5px] mt-2 leading-snug whitespace-pre-wrap">${esc(p.bio ?? p.about)}</p>
+                            <div class="flex flex-wrap gap-x-3 mt-2 text-[11.5px] text-slate-500">${p.location ? `<span>📍 ${esc(p.location)}</span>` : ''}${p.website ? `<span class="text-[#1d9bf0]">🔗 ${esc(p.website)}</span>` : ''}${p.joined ? `<span>🗓 Joined ${esc(p.joined)}</span>` : ''}</div>
                             <div class="flex items-center gap-3 mt-2.5 text-xs">
                                 <span><b class="font-bold">${esc(p.following || '342')}</b> <span class="text-slate-500">Following</span></span>
                                 <span><b class="font-bold">${esc(p.followers || '12,4K')}</b> <span class="text-slate-500">Followers</span></span>
                             </div>
                         </div>
                         <div class="grid grid-cols-4 border-b ${dark ? 'border-zinc-800' : 'border-slate-200'} text-[11px] font-bold text-center text-slate-500">
-                            <div class="py-2.5 ${dark ? 'text-white' : 'text-black'} border-b-2 border-[#1d9bf0]">Posts</div>
-                            <div class="py-2.5">Replies</div>
-                            <div class="py-2.5">Media</div>
-                            <div class="py-2.5">Likes</div>
+                            ${['Posts', 'Replies', 'Media', 'Likes'].map(t => `<div class="py-2.5 ${t === tab ? (dark ? 'text-white' : 'text-black') + ' border-b-2 border-[#1d9bf0]' : ''}">${t}</div>`).join('')}
                         </div>
+                        ${p.xPosts.map(t => `<div class="px-4 py-3 flex gap-2.5 border-b ${dark ? 'border-zinc-800' : 'border-slate-100'}">${avatarHTML(ch, 'w-9 h-9', 'text-xs')}<div class="flex-1 min-w-0">
+                            ${t.pinned ? '<div class="text-[10px] text-slate-500">📌 Pinned</div>' : ''}<div class="text-[12px] leading-snug"><b>${esc(p.name)}</b> <span class="text-slate-500">@${esc(p.username || 'username')} · ${esc(t.time)}</span></div>
+                            <div class="text-[12.5px] leading-snug whitespace-pre-wrap break-words">${esc(t.text)}</div>
+                            <div class="flex justify-between mt-2 text-slate-500">${['message-circle', 'repeat-2', 'heart', 'share'].map(n => `<i data-lucide="${n}" class="w-3.5 h-3.5"></i>`).join('')}</div></div></div>`).join('')}
                     </div>`;
             } else if (v.type === 'profile') {
                 const p = v.profile;
@@ -2469,6 +2736,22 @@
                         </div>
                         ${(po.showCommentsInPreview !== false && Array.isArray(po.commentsList) && po.commentsList.length) ? `<div class="mt-3 pt-3 border-t ${dark ? 'border-zinc-800' : 'border-slate-200/80'} space-y-2.5">${po.commentsList.map(cm => `<div class="flex items-start gap-2 text-[13px]">${avatarHTML({ name: cm.name, photo: cm.photo, color: cm.color || '#6366f1' }, 'w-6 h-6', 'text-[10px]')}<div class="min-w-0 flex-1"><div class="flex items-center gap-1.5"><b>${esc(cm.name)}</b><span class="text-slate-500 text-[12px]">${esc(cm.handle)} · ${esc(cm.time)}</span></div><div class="mt-0.5 whitespace-pre-wrap break-words">${esc(cm.text)}</div></div></div>`).join('')}</div>` : ''}
                     </div>`;
+                } else if (v.platform === 'instagram') {
+                    const user = esc(String(po.handle || po.name).replace(/^@/, ''));
+                    const ic = n => `<i data-lucide="${n}" class="w-6 h-6"></i>`;
+                    inner = `${renderStatusBarHTML(dark, v)}
+                        <div class="flex-1 overflow-y-auto ${dark ? 'bg-black text-white' : 'bg-white text-black'}">
+                            <div class="px-3 py-2 flex items-center gap-3">${ic('chevron-left')}<b class="text-[15px]">Posts</b></div>
+                            <div class="px-3 py-2 flex items-center gap-2.5">${avatarHTML(ch, 'w-8 h-8', 'text-xs')}<b class="flex-1 text-[13px] leading-snug">${user}${po.verified ? ' <span class="text-[#0095f6]">✔</span>' : ''}</b>${ic('more-horizontal')}</div>
+                            ${po.image ? `<img src="${po.image}" class="w-full aspect-square object-cover">` : `<div class="w-full aspect-square flex items-center justify-center opacity-40 ${dark ? 'bg-zinc-900' : 'bg-zinc-100'}">${ic('image')}</div>`}
+                            <div class="px-3 pt-2.5 flex items-center gap-4">${ic('heart')}${ic('message-circle')}${ic('send')}<span class="flex-1"></span>${ic('bookmark')}</div>
+                            <div class="px-3 py-2 text-[13px] leading-snug space-y-1">
+                                <b>${esc(po.likes)} likes</b>
+                                <p class="whitespace-pre-wrap break-words"><b>${user}</b> ${esc(po.content)}</p>
+                                <div class="opacity-50">View all ${esc(po.replies)} comments</div>
+                                <div class="text-[11px] opacity-50">${esc(po.date)}</div>
+                            </div>
+                        </div>`;
                 } else {
                     inner = `${renderStatusBarHTML(dark, v)}
                         <div class="flex-1 overflow-y-auto p-4 ${dark ? 'bg-black text-white' : 'bg-white text-[#0f1419]'}">
@@ -2583,27 +2866,18 @@
             const p = document.getElementById('preview-popover');
             p.classList.toggle('hidden');
             syncPreviewPopoverUI();
-            lucide.createIcons();
         }
         function setPreviewOS(os) { previewSettings.os = os; syncPreviewPopoverUI(); renderPhonePreview(); }
-        function setPreviewOutput(out) {
-            previewSettings.output = out;
-            exportSettings.mode = out === 'social' ? 'social' : 'frame';
-            syncPreviewPopoverUI();
-            updateExportUI();
-            renderPhonePreview();
-        }
-        function setSocialRatio(r) {
-            previewSettings.socialRatio = r;
-            exportSettings.socialRatio = r;
-            previewSettings.output = 'social';
-            exportSettings.mode = 'social';
-            syncPreviewPopoverUI();
-            updateExportUI();
-            renderPhonePreview();
-        }
+        function setPreviewOutput(out) { previewSettings.output = out; syncPreviewPopoverUI(); renderPhonePreview(); }
+        function setSocialRatio(r) { previewSettings.socialRatio = r; exportSettings.socialRatio = r; syncPreviewPopoverUI(); renderPhonePreview(); }
         function setZoom(z) { previewSettings.zoom = Number(z); document.getElementById('zoom-val').textContent = z + '%'; applyZoom(); }
         function adjustZoom(d) { const nz = Math.max(50, Math.min(130, previewSettings.zoom + d)); document.getElementById('zoom-slider').value = nz; setZoom(nz); }
+        function applyZoom() {
+            const wrap = document.getElementById('phone-scale-wrap'), area = wrap.parentElement;
+            if (!wrap.offsetHeight || !area.clientHeight) return;
+            const fit = Math.min(1, (area.clientWidth - 24) / wrap.offsetWidth, (area.clientHeight - 100) / wrap.offsetHeight);
+            wrap.style.transform = `scale(${Math.max(0.2, fit) * previewSettings.zoom / 90})`;
+        }
         function setTextZoom(tz) {
             previewSettings.textZoom = Math.max(75, Math.min(150, Number(tz) || 100));
             const valEl = document.getElementById('text-zoom-val');
@@ -2652,13 +2926,14 @@
         }
         function openExportModal() {
             document.getElementById('export-modal-title').textContent = `Export "${getActiveView().name}"`;
-            exportSettings.mode = previewSettings.output === 'social' ? 'social' : 'frame';
-            exportSettings.socialRatio = previewSettings.socialRatio || 'vertical';
+            if (previewSettings.output === 'social') {
+                exportSettings.mode = 'social';
+                exportSettings.socialRatio = previewSettings.socialRatio;
+            } else if (exportSettings.mode === 'social') exportSettings.mode = 'frame';
             populateExportDevices();
             updateExportUI();
             const m = document.getElementById('export-modal');
             m.classList.remove('hidden'); m.classList.add('flex');
-            refreshExportCapturePreview();
         }
         function closeExportModal() {
             const m = document.getElementById('export-modal');
@@ -2668,218 +2943,36 @@
             exportSettings.moreOpen = !exportSettings.moreOpen;
             document.getElementById('export-more-panel').classList.toggle('hidden', !exportSettings.moreOpen);
             document.getElementById('export-more-btn').textContent = exportSettings.moreOpen ? 'Done' : 'More';
-            refreshExportCapturePreview();
         }
         function setExportMode(m) {
             exportSettings.mode = m;
-            if (m === 'social') {
-                previewSettings.output = 'social';
-            } else if (m === 'frame' || m === 'screen') {
-                previewSettings.output = 'device';
+            if (m !== 'card') {
+                previewSettings.output = m === 'social' ? 'social' : 'device';
+                if (m === 'social') previewSettings.socialRatio = exportSettings.socialRatio;
+                syncPreviewPopoverUI(); renderPhonePreview();
             }
             updateExportUI();
-            syncPreviewPopoverUI();
-            renderPhonePreview();
-            refreshExportCapturePreview();
         }
-        function setExportDevice(id) { exportSettings.deviceId = id; updateExportUI(); refreshExportCapturePreview(); }
-        function setExportSocial(r) {
-            exportSettings.socialRatio = r;
-            previewSettings.socialRatio = r;
-            previewSettings.output = 'social';
-            exportSettings.mode = 'social';
-            updateExportUI();
-            syncPreviewPopoverUI();
-            renderPhonePreview();
-            refreshExportCapturePreview();
-        }
+        function setExportDevice(id) { exportSettings.deviceId = id; updateExportUI(); }
+        function setExportSocial(r) { exportSettings.socialRatio = r; previewSettings.socialRatio = r; previewSettings.output = 'social'; updateExportUI(); renderPhonePreview(); }
         function getTargetDimensions() {
             const dev = IPHONE_DEVICES.find(d => d.id === exportSettings.deviceId) || IPHONE_DEVICES[7];
-            if (exportSettings.mode === 'social' || previewSettings.output === 'social') {
-                const s = SOCIAL_SIZES[previewSettings.socialRatio || exportSettings.socialRatio] || SOCIAL_SIZES.vertical;
-                return { w: s.w, h: s.h, label: `${s.label} (${s.ratio})` };
+            if (exportSettings.mode === 'frame') return { w: dev.fw, h: dev.fh, label: `${dev.name} · With frame · ${dev.fw}×${dev.fh}` };
+            if (exportSettings.mode === 'screen') return { w: dev.sw, h: dev.sh, label: `${dev.name} · Screen only · ${dev.sw}×${dev.sh}` };
+            if (exportSettings.mode === 'social') {
+                const s = SOCIAL_SIZES[exportSettings.socialRatio];
+                return { w: s.w, h: s.h, label: `${s.label} (${s.ratio}) · ${s.w}×${s.h}` };
             }
-            if (exportSettings.mode === 'frame') {
-                return { w: dev.fw * 2, h: dev.fh * 2, label: `${dev.name} Frame` };
-            }
-            if (exportSettings.mode === 'card') {
-                return { w: 1080, h: 1080, label: 'Standalone Card' };
-            }
-            return { w: dev.sw, h: dev.sh, label: `${dev.name} Screen` };
+            return { w: 1080, h: 1080, label: 'Standalone card · 1080×1080' };
         }
         function updateExportUI() {
-            const dim = getTargetDimensions();
-            const sum = document.getElementById('export-size-summary');
-            if (sum) sum.textContent = `${dim.w}×${dim.h}px`;
+            document.getElementById('export-size-summary').textContent = getTargetDimensions().label;
             ['frame', 'screen', 'social', 'card'].forEach(m => {
-                const el = document.getElementById('exp-mode-' + m);
-                if (!el) return;
-                const active = exportSettings.mode === m;
-                el.className = `px-3.5 py-2 rounded-full border text-xs font-semibold transition ${active ? 'bg-indigo-600 border-indigo-600 text-white' : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800'}`;
+                document.getElementById('exp-mode-' + m).className = `px-3.5 py-2 rounded-full border text-xs font-semibold ${exportSettings.mode === m ? 'bg-indigo-600 border-indigo-600 text-white' : 'border-slate-200 dark:border-slate-700 text-slate-600'}`;
             });
             ['vertical', 'portrait', 'square', 'wide'].forEach(r => {
-                const el = document.getElementById('exp-soc-' + r);
-                if (!el) return;
-                const active = (exportSettings.socialRatio || previewSettings.socialRatio) === r;
-                el.className = `py-2 rounded-xl border text-[11px] font-semibold transition ${active ? 'bg-indigo-50 dark:bg-indigo-950/60 border-indigo-500 text-indigo-700 dark:text-indigo-300' : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}`;
+                document.getElementById('exp-soc-' + r).className = `py-2 rounded-xl border text-[11px] font-semibold ${exportSettings.socialRatio === r ? 'bg-indigo-50 border-indigo-500 text-indigo-700' : 'border-slate-200 dark:border-slate-700 text-slate-600'}`;
             });
-        }
-        function setChatMode(mode) {
-            getActiveView().chat.mode = mode;
-            saveState();
-            renderDynamicEditor();
-            renderPhonePreview();
-        }
-        function setMsgKind(kind) {
-            msgComposer.kind = kind;
-            if (!EXTRA_MSG_TYPES.some(x => x.id === kind)) msgComposer.moreOpen = false;
-            renderDynamicEditor();
-        }
-        function toggleMsgMore() {
-            msgComposer.moreOpen = !msgComposer.moreOpen;
-            renderDynamicEditor();
-        }
-        function handleMsgKeydown(e) {
-            if (e.key === 'Enter' && !e.shiftKey) {
-                e.preventDefault();
-                addChatMessage();
-            }
-        }
-        function quickAddPartner() {
-            openCharacterModal(false);
-        }
-        function quickAddGroupMember() {
-            openCharacterModal(true);
-        }
-        function removeGroupMember(id) {
-            const c = getActiveView().chat;
-            if (!Array.isArray(c.participants) || c.participants.length <= 1) return;
-            c.participants = c.participants.filter(x => x !== id);
-            if (c.groupOwnerId === id) c.groupOwnerId = c.participants[0];
-            saveState();
-            renderDynamicEditor();
-            renderPhonePreview();
-        }
-        function handlePostImage(e) {
-            const f = e.target.files[0]; if (!f) return;
-            const r = new FileReader();
-            r.onload = ev => {
-                const v = getActiveView();
-                if (!v.post) v.post = createDefaultView('tmp').post;
-                v.post.image = ev.target.result;
-                saveState();
-                renderDynamicEditor();
-                renderPhonePreview();
-            };
-            r.readAsDataURL(f);
-            e.target.value = '';
-        }
-        async function buildExportCanvas(highRes = false) {
-            if (document.fonts && document.fonts.ready) await document.fonts.ready;
-            const v = getActiveView();
-            const isStandaloneXPost = v.platform === 'x' && v.type === 'post';
-            const wrap = document.getElementById('phone-scale-wrap');
-            const prevTransform = wrap ? wrap.style.transform : '';
-            const prevMarginBottom = wrap ? wrap.style.marginBottom : '';
-
-            try {
-                if (wrap) {
-                    wrap.style.transform = 'scale(1)';
-                    wrap.style.marginBottom = '0px';
-                }
-                await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
-
-                const scale = highRes ? 2.5 : 1.25;
-                let outCanvas;
-                let fname;
-
-                if (isStandaloneXPost) {
-                    const cardEl = document.getElementById('x-post-capture') || document.getElementById('phone-screen');
-                    outCanvas = await html2canvas(cardEl, {
-                        scale,
-                        useCORS: true,
-                        allowTaint: true,
-                        backgroundColor: previewSettings.darkMode ? '#000000' : '#ffffff',
-                        logging: false
-                    });
-                    fname = `AU_${v.name.replace(/\s+/g, '_')}_${outCanvas.width}x${outCanvas.height}.png`;
-                    return { outCanvas, fname };
-                }
-
-                const activeMode = previewSettings.output === 'social' ? 'social' : exportSettings.mode;
-                const dim = getTargetDimensions();
-                const targetEl = activeMode === 'frame'
-                    ? document.getElementById('phone-frame')
-                    : document.getElementById('phone-screen');
-                const rawCanvas = await html2canvas(targetEl, {
-                    scale,
-                    useCORS: true,
-                    allowTaint: true,
-                    backgroundColor: activeMode === 'frame' ? null : (previewSettings.darkMode ? '#0b141a' : '#ffffff'),
-                    logging: false
-                });
-
-                if (activeMode === 'social') {
-                    const s = SOCIAL_SIZES[previewSettings.socialRatio] || SOCIAL_SIZES.vertical;
-                    const targetW = highRes ? s.w : Math.round(s.w * 0.5);
-                    const targetH = highRes ? s.h : Math.round(s.h * 0.5);
-                    outCanvas = document.createElement('canvas');
-                    outCanvas.width = targetW;
-                    outCanvas.height = targetH;
-                    const ctx = outCanvas.getContext('2d');
-                    ctx.fillStyle = previewSettings.darkMode ? '#0b141a' : '#ffffff';
-                    ctx.fillRect(0, 0, targetW, targetH);
-                    const fitScale = Math.min(targetW / rawCanvas.width, targetH / rawCanvas.height);
-                    const dw = rawCanvas.width * fitScale;
-                    const dh = rawCanvas.height * fitScale;
-                    ctx.drawImage(rawCanvas, (targetW - dw) / 2, (targetH - dh) / 2, dw, dh);
-                    fname = `AU_${v.name.replace(/\s+/g, '_')}_${s.ratio.replace(':', 'x')}_${targetW}x${targetH}.png`;
-                } else {
-                    const targetW = highRes ? dim.w : Math.round(dim.w * 0.6);
-                    const targetH = highRes ? dim.h : Math.round(dim.h * 0.6);
-                    outCanvas = document.createElement('canvas');
-                    outCanvas.width = targetW;
-                    outCanvas.height = targetH;
-                    const ctx = outCanvas.getContext('2d');
-                    if (activeMode !== 'frame') {
-                        ctx.fillStyle = previewSettings.darkMode ? '#0b141a' : '#ffffff';
-                        ctx.fillRect(0, 0, targetW, targetH);
-                    }
-                    const fitScale = Math.min(targetW / rawCanvas.width, targetH / rawCanvas.height);
-                    const dw = rawCanvas.width * fitScale;
-                    const dh = rawCanvas.height * fitScale;
-                    ctx.drawImage(rawCanvas, (targetW - dw) / 2, (targetH - dh) / 2, dw, dh);
-                    fname = `AU_${v.name.replace(/\s+/g, '_')}_${targetW}x${targetH}.png`;
-                }
-
-                return { outCanvas, fname };
-            } finally {
-                if (wrap) {
-                    wrap.style.transform = prevTransform;
-                    wrap.style.marginBottom = prevMarginBottom;
-                }
-            }
-        }
-
-        let lastCaptureDataURL = null;
-        let lastCaptureFname = null;
-        async function refreshExportCapturePreview() {
-            const img = document.getElementById('export-capture-img');
-            const loader = document.getElementById('export-capture-loading');
-            if (!img || !loader) return;
-            loader.classList.remove('hidden');
-            img.classList.add('hidden');
-            try {
-                const { outCanvas, fname } = await buildExportCanvas(false);
-                lastCaptureDataURL = outCanvas.toDataURL('image/png');
-                lastCaptureFname = fname;
-                img.src = lastCaptureDataURL;
-                img.classList.remove('hidden');
-                loader.classList.add('hidden');
-            } catch (e) {
-                console.error(e);
-                loader.textContent = 'Gagal memuat preview capture.';
-            }
         }
 
         async function runExportPNG(share = false) {
@@ -2887,19 +2980,41 @@
             btn.disabled = true;
             btn.textContent = 'Memproses...';
             try {
+                if (document.fonts && document.fonts.ready) await document.fonts.ready;
                 const v = getActiveView();
-                const hifi = document.getElementById('export-hifi').checked;
-                const { outCanvas, fname } = await buildExportCanvas(hifi);
-                const finalFname = lastCaptureFname || fname;
+                const isStandaloneXPost = v.platform === 'x' && v.type === 'post';
+                const scale = document.getElementById('export-hifi').checked ? 3 : 2;
+                let outCanvas;
+                let fname;
+
+                if (isStandaloneXPost) {
+                    const cardEl = document.getElementById('x-post-capture') || document.getElementById('phone-screen');
+                    outCanvas = await renderExact(cardEl);
+                    fname = `AU_${v.name.replace(/\s+/g, '_')}_${outCanvas.width}x${outCanvas.height}.png`;
+                } else {
+                    const dim = getTargetDimensions();
+                    const targetEl = exportSettings.mode === 'frame' ? document.getElementById('phone-frame') : document.getElementById('phone-screen');
+                    const rawCanvas = await renderExact(targetEl, exportSettings.mode === 'social' ? dim.w : 0);
+                    outCanvas = document.createElement('canvas');
+                    outCanvas.width = dim.w;
+                    outCanvas.height = dim.h;
+                    const ctx = outCanvas.getContext('2d');
+
+                    // Muat utuh (tanpa crop), diletakkan di tengah
+                    const fit = Math.min(dim.w / rawCanvas.width, dim.h / rawCanvas.height);
+                    const dw = rawCanvas.width * fit, dh = rawCanvas.height * fit;
+                    ctx.drawImage(rawCanvas, (dim.w - dw) / 2, (dim.h - dh) / 2, dw, dh);
+                    fname = `AU_${v.name.replace(/\s+/g, '_')}_${dim.w}x${dim.h}.png`;
+                }
 
                 if (share && navigator.share) {
                     outCanvas.toBlob(async blob => {
-                        const file = new File([blob], finalFname, { type: 'image/png' });
+                        const file = new File([blob], fname, { type: 'image/png' });
                         try { await navigator.share({ files: [file], title: v.name }); } catch (e) {}
                     });
                 } else {
                     const a = document.createElement('a');
-                    a.download = finalFname;
+                    a.download = fname;
                     a.href = outCanvas.toDataURL('image/png');
                     a.click();
                     showToast('PNG berhasil diunduh!');
@@ -2914,6 +3029,42 @@
             }
         }
 
+        async function renderExact(target, width) {
+            const wrap = document.getElementById('phone-scale-wrap');
+            const old = { transform: wrap.style.transform, transition: wrap.style.transition };
+            wrap.style.transition = 'none';
+            wrap.style.transform = 'none';
+            try {
+                await document.fonts.ready;
+                const scale = width ? width / target.offsetWidth : 3;
+                return await modernScreenshot.domToCanvas(target, { scale, style: { boxShadow: 'none', margin: '0' } });
+            } finally {
+                Object.assign(wrap.style, old);
+            }
+        }
+
+        async function capturePreview() {
+            const btn = document.getElementById('btn-capture');
+            btn.disabled = true;
+            try {
+                const v = getActiveView();
+                const card = document.getElementById('x-post-capture');
+                const social = previewSettings.output === 'social' && !card;
+                const target = card || document.getElementById('phone-frame');
+                const canvas = await renderExact(target, social ? SOCIAL_SIZES[previewSettings.socialRatio].w : 0);
+                const a = document.createElement('a');
+                a.download = `AU_${v.name.replace(/\s+/g, '_')}_${canvas.width}x${canvas.height}.png`;
+                a.href = canvas.toDataURL('image/png');
+                a.click();
+                showToast('Preview tersimpan!');
+            } catch (e) {
+                console.error(e);
+                showToast('Gagal capture preview.');
+            } finally {
+                btn.disabled = false;
+            }
+        }
+
         function renderAll() {
             renderTabs();
             renderPlatformGrid();
@@ -2923,16 +3074,15 @@
             renderPhonePreview();
         }
 
-        window.addEventListener('DOMContentLoaded', () => {
+        window.addEventListener('DOMContentLoaded', async () => {
+            navigator.storage?.persist?.();
+            try { window.__saved = await idb('readonly', st => st.get('state')); } catch (e) {}
             loadState();
             renderAll();
             initCropDrag();
-            syncMobileDrawerUI(false, false);
-        });
-        window.addEventListener('resize', () => {
-            syncMobileDrawerUI(false, false);
-            renderPhonePreview();
-            applyZoom();
+            const watcher = new ResizeObserver(applyZoom);
+            watcher.observe(document.getElementById('preview-area'));
+            watcher.observe(document.getElementById('phone-scale-wrap'));
         });
     </script>
 </body>
