@@ -33,6 +33,8 @@
         .msg-in-tail { border-top-left-radius: 3px !important; }
         .msg-out-tail { border-top-right-radius: 3px !important; }
         .no-scrollbar::-webkit-scrollbar { display: none; }
+        #phone-screen, #phone-screen * { scrollbar-width: none; }
+        #phone-screen::-webkit-scrollbar, #phone-screen *::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     .app-instagram .bub-out{background:linear-gradient(135deg,#7638fa,#d300c5)!important;color:#fff!important;border-radius:18px}.app-instagram .bub-in{background:#efefef!important;color:#000!important;border-radius:18px}.app-instagram .ch-body{background-color:#fff}
 .app-tiktok .bub-out{background:#20d5ec!important;color:#000!important;border-radius:18px}.app-tiktok .bub-in{background:#f1f1f2!important;color:#161823!important;border-radius:18px}.app-tiktok .ch-body{background-color:#fff}
@@ -3034,11 +3036,17 @@
             const old = { transform: wrap.style.transform, transition: wrap.style.transition };
             wrap.style.transition = 'none';
             wrap.style.transform = 'none';
+            // Matikan scroll selama capture supaya scrollbar tidak ikut ter-export
+            const scrollers = [target, ...target.querySelectorAll('*')]
+                .filter(el => /(auto|scroll)/.test(getComputedStyle(el).overflow))
+                .map(el => ({ el, overflow: el.style.overflow, top: el.scrollTop, left: el.scrollLeft }));
+            scrollers.forEach(s => { s.el.style.overflow = 'hidden'; });
             try {
                 await document.fonts.ready;
                 const scale = width ? width / target.offsetWidth : 3;
-                return await modernScreenshot.domToCanvas(target, { scale, style: { boxShadow: 'none', margin: '0' } });
+                return await modernScreenshot.domToCanvas(target, { scale, style: { boxShadow: 'none', margin: '0' }, features: { restoreScrollPosition: true } });
             } finally {
+                scrollers.forEach(s => { s.el.style.overflow = s.overflow; s.el.scrollTop = s.top; s.el.scrollLeft = s.left; });
                 Object.assign(wrap.style, old);
             }
         }
